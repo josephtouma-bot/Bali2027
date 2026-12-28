@@ -1,0 +1,5289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#B84312" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Bali Mayhem" />
+  <meta name="application-name" content="Bali Mayhem" />
+  <meta name="description" content="Offline Bali Mayhem trip countdown, resort guide, dinner reservations, weather, photos, and flight games." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2242%22%20fill%3D%22%23B84312%22%2F%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2242%22%20fill%3D%22%233D1A0C%22%20opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%2274%22%20r%3D%2234%22%20fill%3D%22%23E09A56%22%2F%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%2274%22%20r%3D%2224%22%20fill%3D%22%23F0E6D4%22%2F%3E%3Cpath%20d%3D%22M0%20120%20Q48%2096%2096%20120%20T192%20120%20L192%20192%20L0%20192%20Z%22%20fill%3D%22%235A2410%22%2F%3E%3Cpath%20d%3D%22M0%20144%20Q48%20124%2096%20144%20T192%20144%20L192%20192%20L0%20192%20Z%22%20fill%3D%22%233D1A0C%22%20opacity%3D%220.48%22%2F%3E%3Cpath%20d%3D%22M24%20148%20Q60%20132%2096%20148%20T168%20148%22%20fill%3D%22none%22%20stroke%3D%22%23E8DEC8%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E" />
+  <link rel="apple-touch-icon" id="appleTouchIcon" sizes="180x180" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20192%20192%22%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2242%22%20fill%3D%22%23B84312%22%2F%3E%3Crect%20width%3D%22192%22%20height%3D%22192%22%20rx%3D%2242%22%20fill%3D%22%233D1A0C%22%20opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%2274%22%20r%3D%2234%22%20fill%3D%22%23E09A56%22%2F%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%2274%22%20r%3D%2224%22%20fill%3D%22%23F0E6D4%22%2F%3E%3Cpath%20d%3D%22M0%20120%20Q48%2096%2096%20120%20T192%20120%20L192%20192%20L0%20192%20Z%22%20fill%3D%22%235A2410%22%2F%3E%3Cpath%20d%3D%22M0%20144%20Q48%20124%2096%20144%20T192%20144%20L192%20192%20L0%20192%20Z%22%20fill%3D%22%233D1A0C%22%20opacity%3D%220.48%22%2F%3E%3Cpath%20d%3D%22M24%20148%20Q60%20132%2096%20148%20T168%20148%22%20fill%3D%22none%22%20stroke%3D%22%23E8DEC8%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E" />
+  <link rel="manifest" id="appManifest" href="data:application/manifest+json,%7B%22name%22%3A%22Bali%20Mayhem%22%2C%22short_name%22%3A%22Bali%20Mayhem%22%2C%22description%22%3A%22Offline%20Bali%20Mayhem%20trip%20countdown%2C%20resort%20guide%2C%20dinner%20reservations%2C%20weather%2C%20photos%2C%20and%20flight%20games.%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22background_color%22%3A%22%23E8DEC8%22%2C%22theme_color%22%3A%22%23B84312%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%2520192%2520192%2522%253E%253Crect%2520width%253D%2522192%2522%2520height%253D%2522192%2522%2520rx%253D%252242%2522%2520fill%253D%2522%2523B84312%2522%252F%253E%253Crect%2520width%253D%2522192%2522%2520height%253D%2522192%2522%2520rx%253D%252242%2522%2520fill%253D%2522%25233D1A0C%2522%2520opacity%253D%25220.22%2522%252F%253E%253Ccircle%2520cx%253D%252296%2522%2520cy%253D%252274%2522%2520r%253D%252234%2522%2520fill%253D%2522%2523E09A56%2522%252F%253E%253Ccircle%2520cx%253D%252296%2522%2520cy%253D%252274%2522%2520r%253D%252224%2522%2520fill%253D%2522%2523F0E6D4%2522%252F%253E%253Cpath%2520d%253D%2522M0%2520120%2520Q48%252096%252096%2520120%2520T192%2520120%2520L192%2520192%2520L0%2520192%2520Z%2522%2520fill%253D%2522%25235A2410%2522%252F%253E%253Cpath%2520d%253D%2522M0%2520144%2520Q48%2520124%252096%2520144%2520T192%2520144%2520L192%2520192%2520L0%2520192%2520Z%2522%2520fill%253D%2522%25233D1A0C%2522%2520opacity%253D%25220.48%2522%252F%253E%253Cpath%2520d%253D%2522M24%2520148%2520Q60%2520132%252096%2520148%2520T168%2520148%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%2523E8DEC8%2522%2520stroke-width%253D%25226%2522%2520stroke-linecap%253D%2522round%2522%252F%253E%253C%252Fsvg%253E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%2C%22purpose%22%3A%22any%20maskable%22%7D%5D%7D" />
+  <title>Bali Mayhem · Dec 2026 – Jan 2027</title>
+  <style>
+    /* =====================================================================
+       DESIGN TOKENS — Warm Earthy Tones + Deep Ocean Teal
+       Travertine Sand · Linen Cream · Baked Clay · Olive Sage · Ocean Teal
+       100% offline system typography, zero external dependencies
+    ===================================================================== */
+    :root {
+      --bg: #E5D9C3;
+      --bg-elev: #F0E6D4;
+      --bg-sand: #DDD0B9;
+      --bg-sand-soft: #E7DAC5;
+      --border: #CBB99F;
+      --border-soft: #D6C6AE;
+
+      --teal-900: #3D1A0C;
+      --teal-800: #5A2410;
+      --teal-700: #B84312;
+      --teal-600: #C8501A;
+      --teal-100: #F2D8C9;
+      --teal-50: #F7E8DE;
+
+      /* Earthy terracotta / baked clay */
+      --clay-700: #965236;
+      --clay-600: #B86B4B;
+      --clay-500: #C97F60;
+      --clay-100: #EAD6CB;
+
+      /* Muted olive sage */
+      --sage-700: #4E5B45;
+      --sage-600: #6D7C62;
+      --sage-100: #D8E0D2;
+
+      /* Driftwood & warm ochre */
+      --taupe-700: #6B5847;
+      --taupe-600: #8A7562;
+      --taupe-100: #DDD2C3;
+
+      --ochre-700: #8C6426;
+      --ochre-100: #ECDEC4;
+
+      --ink-900: #2B2621;
+      --ink-700: #494139;
+      --ink-500: #5C5147;
+      --ink-400: #75685B;
+
+      --shadow-sm: 0 2px 8px rgba(43, 38, 33, 0.06);
+      --shadow-md: 0 8px 24px rgba(61, 26, 12, 0.12);
+      --shadow-lg: 0 14px 36px rgba(61, 26, 12, 0.22);
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-serif: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+
+      --nav-h: 66px;
+      --max-w: 980px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background:
+        repeating-linear-gradient(
+          92deg,
+          rgba(90, 36, 16, 0.025) 0px,
+          rgba(90, 36, 16, 0.025) 2px,
+          transparent 2px,
+          transparent 14px,
+          rgba(184, 67, 18, 0.018) 14px,
+          rgba(184, 67, 18, 0.018) 16px,
+          transparent 16px,
+          transparent 34px
+        ),
+        linear-gradient(180deg, #E9DEC9 0%, #DECEB2 100%);
+      background-attachment: fixed;
+      color: var(--ink-900);
+      line-height: 1.5;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 20px);
+      overflow-x: hidden;
+    }
+
+    @media (min-width: 780px) {
+      body {
+        padding-bottom: 48px;
+      }
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    button, a, label, .check-toggle, .photo-tile, .mem-card, .filter-pill, .desktop-tab, .mobile-tab {
+      touch-action: manipulation;
+    }
+
+    /* =====================================================================
+       HEADER & DESKTOP NAVIGATION
+    ===================================================================== */
+    .app-header {
+      background:
+        repeating-linear-gradient(
+          94deg,
+          rgba(255, 210, 168, 0.06) 0px,
+          rgba(255, 210, 168, 0.06) 2px,
+          transparent 2px,
+          transparent 13px,
+          rgba(32, 11, 4, 0.14) 13px,
+          rgba(32, 11, 4, 0.14) 16px,
+          transparent 16px,
+          transparent 31px
+        ),
+        repeating-linear-gradient(
+          180deg,
+          rgba(224, 154, 86, 0.06) 0px,
+          transparent 6px,
+          rgba(45, 16, 6, 0.08) 12px,
+          transparent 22px
+        ),
+        linear-gradient(135deg, #3D1A0C 0%, #6B2A12 42%, #B84312 100%);
+      color: #FAF6F0;
+      position: relative;
+      overflow: hidden;
+      padding: calc(22px + env(safe-area-inset-top)) calc(20px + env(safe-area-inset-right)) 20px calc(20px + env(safe-area-inset-left));
+    }
+
+    .app-header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(184, 107, 75, 0.34) 0%, transparent 42%),
+        radial-gradient(circle at 12% 108%, rgba(237, 228, 214, 0.16) 0%, transparent 48%);
+      pointer-events: none;
+    }
+
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: rgba(252, 249, 244, 0.14);
+      border: 1px solid rgba(252, 249, 244, 0.24);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      backdrop-filter: blur(4px);
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: rgba(250, 246, 240, 0.84);
+      margin-top: 2px;
+      letter-spacing: 0.02em;
+    }
+
+    .offline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: rgba(252, 249, 244, 0.13);
+      border: 1px solid rgba(252, 249, 244, 0.22);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: #FAF6F0;
+      white-space: nowrap;
+    }
+
+    .offline-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #9CE2B8;
+      box-shadow: 0 0 0 3px rgba(156, 226, 184, 0.22);
+    }
+
+    /* Desktop Top Tabs */
+    .desktop-nav {
+      display: none;
+      margin-top: 18px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    @media (min-width: 780px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .desktop-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(252, 249, 244, 0.2);
+      background: rgba(252, 249, 244, 0.1);
+      color: rgba(250, 246, 240, 0.92);
+      font-size: 0.87rem;
+      font-weight: 600;
+      transition: background 0.18s ease, transform 0.18s ease, color 0.18s ease;
+    }
+
+    .desktop-tab:hover {
+      background: rgba(252, 249, 244, 0.18);
+    }
+
+    .desktop-tab.active {
+      background: var(--bg);
+      color: var(--teal-900);
+      border-color: var(--bg);
+      box-shadow: 0 4px 12px rgba(61, 26, 12, 0.22);
+    }
+
+    /* Mobile Bottom Navigation (6 tabs) */
+    .mobile-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: rgba(236, 225, 206, 0.97);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      gap: 2px;
+      padding: 5px calc(4px + env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) calc(4px + env(safe-area-inset-left));
+      box-shadow: 0 -4px 18px rgba(43, 38, 33, 0.08);
+    }
+
+    @media (min-width: 780px) {
+      .mobile-nav {
+        display: none;
+      }
+    }
+
+    .mobile-tab {
+      border: none;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      padding: 5px 1px;
+      border-radius: 10px;
+      color: var(--ink-500);
+      font-size: 0.64rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      transition: color 0.16s ease, background 0.16s ease;
+      flex: 1 0 54px;
+      min-width: 54px;
+    }
+    .mobile-nav::-webkit-scrollbar { display: none; }
+
+    .mobile-tab.active {
+      color: var(--teal-800);
+      background: var(--teal-50);
+    }
+
+    .mobile-tab svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    /* =====================================================================
+       MAIN CONTENT & CARDS
+    ===================================================================== */
+    .main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 18px 14px 24px;
+    }
+
+    @media (min-width: 780px) {
+      .main {
+        padding: 24px 20px 32px;
+      }
+    }
+
+    .tab-panel {
+      display: none;
+      animation: fadeSlide 0.24s ease;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 780px) {
+      .card {
+        padding: 22px 24px;
+      }
+    }
+
+    .card-sand {
+      background: var(--bg-sand-soft);
+      border-color: var(--border);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 0;
+      color: var(--teal-900);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-subtitle {
+      font-size: 0.83rem;
+      color: var(--ink-500);
+      margin: 3px 0 0;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .badge-teal { background: var(--teal-100); color: var(--teal-800); }
+    .badge-clay { background: var(--clay-100); color: var(--clay-700); }
+    .badge-sage { background: var(--sage-100); color: var(--sage-700); }
+    .badge-ochre { background: var(--ochre-100); color: var(--ochre-700); }
+    .badge-sand { background: var(--bg-sand); color: var(--taupe-700); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 720px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border: 1px solid transparent;
+      border-radius: var(--radius-pill);
+      padding: 9px 16px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.16s ease;
+    }
+
+    .btn-primary {
+      background: var(--teal-700);
+      color: #FAF6F0;
+    }
+
+    .btn-primary:hover {
+      background: var(--teal-800);
+    }
+
+    .btn-clay {
+      background: var(--clay-600);
+      color: #FAF6F0;
+    }
+
+    .btn-clay:hover {
+      background: var(--clay-700);
+    }
+
+    .btn-outline {
+      background: var(--bg-elev);
+      border-color: var(--border);
+      color: var(--ink-700);
+    }
+
+    .btn-outline:hover {
+      background: var(--bg-sand-soft);
+      border-color: #CBBBA4;
+    }
+
+    .btn-sm {
+      padding: 6px 12px;
+      font-size: 0.78rem;
+    }
+
+    .btn-danger-outline {
+      background: var(--bg-elev);
+      border-color: #E2C0B2;
+      color: var(--clay-700);
+    }
+
+    .btn-danger-outline:hover {
+      background: var(--clay-100);
+    }
+
+    /* =====================================================================
+       HOME TAB — HERO COUNTDOWN, FLIGHTS, PRE-FLIGHT CHECKLIST
+    ===================================================================== */
+    .countdown-hero {
+      background: linear-gradient(148deg, #F0E4D2 0%, #E6D2BC 56%, #EBCBB6 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 16px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (min-width: 780px) {
+      .countdown-hero {
+        padding: 28px 28px;
+      }
+    }
+
+    .countdown-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--clay-700);
+      background: var(--clay-100);
+      border: 1px solid #E5CFC3;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 10px;
+    }
+
+    .countdown-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 4vw, 2rem);
+      margin: 0 0 6px;
+      color: var(--teal-900);
+    }
+
+    .countdown-sub {
+      font-size: 0.88rem;
+      color: var(--ink-500);
+      margin: 0 0 18px;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      max-width: 520px;
+      margin: 0 auto 14px;
+    }
+
+    .cd-box {
+      background: #F2E9D9;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 6px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cd-num {
+      font-size: clamp(1.5rem, 5vw, 2.25rem);
+      font-weight: 800;
+      color: var(--teal-800);
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cd-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--taupe-600);
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    .trip-meta-strip {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.82rem;
+      color: var(--ink-700);
+      font-weight: 600;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .flight-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      background: var(--bg-elev);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .flight-card.outbound {
+      border-top: 4px solid var(--teal-700);
+    }
+
+    .flight-card.return {
+      border-top: 4px solid var(--clay-600);
+    }
+
+    .flight-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .flight-airline {
+      font-weight: 800;
+      font-size: 0.96rem;
+      color: var(--ink-900);
+    }
+
+    .flight-route {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--bg-sand-soft);
+      border-radius: var(--radius-sm);
+    }
+
+    .airport {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .airport.right {
+      text-align: right;
+    }
+
+    .airport-code {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--teal-900);
+      line-height: 1.1;
+    }
+
+    .airport-time {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--ink-700);
+      margin-top: 2px;
+    }
+
+    .airport-note {
+      font-size: 0.72rem;
+      color: var(--ink-500);
+    }
+
+    .route-mid {
+      flex: 1;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      min-width: 72px;
+    }
+
+    .route-line {
+      width: 100%;
+      height: 2px;
+      background: repeating-linear-gradient(to right, var(--teal-600) 0, var(--teal-600) 6px, transparent 6px, transparent 10px);
+    }
+
+    .route-duration {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--teal-800);
+    }
+
+    .flight-details-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.82rem;
+      color: var(--ink-700);
+    }
+
+    .flight-details-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .flight-details-list li::before {
+      content: "•";
+      color: var(--clay-600);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .ref-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 12px;
+      background: var(--clay-100);
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+    }
+
+    .ref-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-weight: 800;
+      font-size: 0.96rem;
+      color: var(--clay-700);
+      letter-spacing: 0.08em;
+    }
+
+    /* Checklists */
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 11px 12px;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      background: var(--bg-elev);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .check-item:hover {
+      border-color: var(--border);
+    }
+
+    .check-item.checked {
+      background: var(--sage-100);
+      border-color: #C7D3BE;
+    }
+
+    .check-item.checked .check-text {
+      text-decoration: line-through;
+      color: var(--ink-500);
+    }
+
+    .check-toggle {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      cursor: pointer;
+      min-width: 0;
+    }
+
+    .check-input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      pointer-events: none;
+    }
+
+    .check-box {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      border: 2px solid #BFB09C;
+      background: #EDE3D0;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .check-item.checked .check-box {
+      background: var(--sage-600);
+      border-color: var(--sage-600);
+      color: #FAF6F0;
+    }
+
+    .check-box svg {
+      width: 14px;
+      height: 14px;
+      opacity: 0;
+      transform: scale(0.7);
+      transition: all 0.15s ease;
+    }
+
+    .check-item.checked .check-box svg {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .check-content {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .check-text {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-900);
+      word-break: break-word;
+    }
+
+    .check-hint {
+      font-size: 0.76rem;
+      color: var(--ink-500);
+      margin-top: 1px;
+    }
+
+    .progress-wrap {
+      width: 100%;
+      height: 10px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-sand);
+      overflow: hidden;
+      margin: 10px 0 6px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--teal-700), var(--sage-600));
+      border-radius: var(--radius-pill);
+      transition: width 0.25s ease;
+    }
+
+    /* =====================================================================
+       RESORT TAB
+    ===================================================================== */
+    .resort-hero {
+      background:
+        repeating-linear-gradient(
+          92deg,
+          rgba(255, 210, 168, 0.05) 0px,
+          rgba(255, 210, 168, 0.05) 2px,
+          transparent 2px,
+          transparent 14px,
+          rgba(32, 11, 4, 0.12) 14px,
+          rgba(32, 11, 4, 0.12) 17px,
+          transparent 17px,
+          transparent 32px
+        ),
+        linear-gradient(135deg, #3D1A0C 0%, #5A2410 45%, #B84312 100%);
+      color: #FAF6F0;
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .resort-hero::after {
+      content: "";
+      position: absolute;
+      right: -30px;
+      bottom: -40px;
+      width: 190px;
+      height: 190px;
+      border-radius: 50%;
+      background: rgba(184, 107, 75, 0.28);
+      pointer-events: none;
+    }
+
+    .resort-name {
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 4vw, 1.8rem);
+      margin: 8px 0 6px;
+      line-height: 1.2;
+      position: relative;
+      z-index: 1;
+    }
+
+    .resort-meta {
+      font-size: 0.86rem;
+      color: rgba(250, 246, 240, 0.88);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--taupe-600);
+      margin-bottom: 3px;
+    }
+
+    .info-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-900);
+    }
+
+    .amenity-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 620px) {
+      .amenity-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .amenity-card {
+      background: var(--bg-sand-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .amenity-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .amenity-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--teal-900);
+      margin-bottom: 2px;
+    }
+
+    .amenity-desc {
+      font-size: 0.8rem;
+      color: var(--ink-500);
+      line-height: 1.4;
+    }
+
+    .dining-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .dining-chip {
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-700);
+    }
+
+    .notes-area {
+      width: 100%;
+      min-height: 120px;
+      resize: vertical;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 16px;
+      line-height: 1.5;
+      background: #E8DCC7;
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .notes-area:focus {
+      border-color: var(--teal-700);
+      box-shadow: 0 0 0 3px rgba(184, 67, 18, 0.18);
+    }
+
+    .save-status {
+      font-size: 0.76rem;
+      color: var(--sage-700);
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       EXPLORE TAB
+    ===================================================================== */
+    .explore-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .explore-item {
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      background: var(--bg-elev);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .explore-item.saved {
+      background: var(--teal-50);
+      border-color: #DCAB91;
+    }
+
+    .explore-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .explore-name {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--teal-900);
+      line-height: 1.25;
+    }
+
+    .explore-meta {
+      font-size: 0.78rem;
+      color: var(--taupe-700);
+      font-weight: 600;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      margin-top: 3px;
+    }
+
+    .explore-desc {
+      font-size: 0.84rem;
+      color: var(--ink-700);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .explore-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .fav-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--ink-500);
+      border-radius: var(--radius-pill);
+      padding: 5px 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+
+    .fav-btn:hover {
+      border-color: var(--clay-500);
+      color: var(--clay-700);
+    }
+
+    .fav-btn.active {
+      background: var(--clay-100);
+      border-color: var(--clay-600);
+      color: var(--clay-700);
+    }
+
+    .alt-club-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .alt-club-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .alt-club-card {
+      background: var(--bg-sand-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 0.8rem;
+      color: var(--ink-700);
+    }
+
+    .alt-club-card strong {
+      display: block;
+      color: var(--teal-900);
+      margin-bottom: 2px;
+    }
+
+    /* =====================================================================
+       WEATHER TAB
+    ===================================================================== */
+    .avg-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .avg-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .avg-tile {
+      background: var(--bg-sand-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 13px 14px;
+    }
+
+    .avg-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+      color: var(--taupe-600);
+    }
+
+    .avg-val {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      margin-top: 3px;
+    }
+
+    .avg-note {
+      font-size: 0.74rem;
+      color: var(--ink-500);
+      margin-top: 2px;
+    }
+
+    .forecast-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .forecast-row {
+      display: grid;
+      grid-template-columns: 88px 36px 1fr auto;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-elev);
+      border: 1px solid var(--border-soft);
+    }
+
+    @media (max-width: 480px) {
+      .forecast-row {
+        grid-template-columns: 74px 32px 1fr auto;
+        gap: 8px;
+        padding: 10px;
+      }
+    }
+
+    .fc-day {
+      font-weight: 700;
+      font-size: 0.86rem;
+      color: var(--teal-900);
+    }
+
+    .fc-icon {
+      font-size: 1.25rem;
+      text-align: center;
+    }
+
+    .fc-desc {
+      font-size: 0.82rem;
+      color: var(--ink-700);
+      line-height: 1.3;
+    }
+
+    .fc-temp-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      min-width: 78px;
+    }
+
+    .fc-temps {
+      font-size: 0.86rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .fc-temps .lo {
+      color: var(--ink-400);
+      font-weight: 600;
+      margin-left: 4px;
+    }
+
+    .temp-bar-track {
+      width: 72px;
+      height: 6px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-sand);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .temp-bar-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(90deg, var(--teal-700), var(--clay-500));
+    }
+
+    .tips-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .tip-box {
+      background: var(--teal-50);
+      border: 1px solid #DEC0AE;
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      color: var(--ink-700);
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    /* Shared Filter & Form Controls */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 12px;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-pill {
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-700);
+    }
+
+    .filter-pill.active {
+      background: var(--teal-700);
+      border-color: var(--teal-700);
+      color: #FAF6F0;
+    }
+
+    .add-item-form {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .add-item-form {
+        grid-template-columns: 1fr 190px auto;
+      }
+    }
+
+    .text-input, .select-input {
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: #E8DCC7;
+      padding: 0 12px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .text-input:focus, .select-input:focus {
+      border-color: var(--teal-700);
+      box-shadow: 0 0 0 3px rgba(184, 67, 18, 0.18);
+    }
+
+    /* =====================================================================
+       GAMES TAB
+    ===================================================================== */
+    .game-selector {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .game-tab-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      border-radius: var(--radius-md);
+      padding: 12px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      transition: all 0.16s ease;
+    }
+
+    .game-tab-btn:hover {
+      border-color: var(--teal-600);
+    }
+
+    .game-tab-btn.active {
+      background: var(--teal-800);
+      border-color: var(--teal-800);
+      color: #FAF6F0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .game-tab-emoji {
+      font-size: 1.35rem;
+    }
+
+    .game-tab-name {
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .game-panel {
+      display: none;
+    }
+
+    .game-panel.active {
+      display: block;
+    }
+
+    /* Memory Match */
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    @media (max-width: 440px) {
+      .memory-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .mem-card {
+      aspect-ratio: 1 / 1.05;
+      perspective: 700px;
+      border: none;
+      background: transparent;
+      padding: 0;
+    }
+
+    .mem-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.34s ease;
+    }
+
+    .mem-card.flipped .mem-inner,
+    .mem-card.matched .mem-inner {
+      transform: rotateY(180deg);
+    }
+
+    .mem-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      border-radius: var(--radius-sm);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .mem-front {
+      background: linear-gradient(145deg, var(--teal-700), var(--teal-900));
+      color: #FAF6F0;
+      font-size: 1.3rem;
+      border-color: var(--teal-900);
+    }
+
+    .mem-back {
+      background: var(--bg-elev);
+      color: var(--ink-900);
+      transform: rotateY(180deg);
+      font-size: 0.78rem;
+      font-weight: 700;
+      line-height: 1.25;
+      word-break: break-word;
+    }
+
+    .mem-back.lang-id {
+      background: var(--bg-sand-soft);
+      color: var(--teal-900);
+    }
+
+    .mem-back.lang-en {
+      background: var(--clay-100);
+      color: var(--clay-700);
+      border-color: #E3C8BB;
+    }
+
+    .mem-card.matched .mem-back {
+      background: var(--sage-100);
+      border-color: var(--sage-600);
+      color: var(--sage-700);
+    }
+
+    .mem-tag {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      opacity: 0.72;
+      margin-bottom: 3px;
+    }
+
+    /* Shared Canvas Game Shell (Wave Surfer & Breeze Catcher) */
+    .game-hud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .canvas-shell {
+      position: relative;
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 2px solid var(--border);
+      background: #EFE0D3;
+      touch-action: none;
+      user-select: none;
+    }
+
+    .game-canvas {
+      display: block;
+      width: 100%;
+      height: 360px;
+    }
+
+    .canvas-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(61, 26, 12, 0.80);
+      color: #FAF6F0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      gap: 10px;
+    }
+
+    .canvas-overlay.hidden {
+      display: none;
+    }
+
+    .touch-controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      max-width: 560px;
+      margin: 10px auto 0;
+    }
+
+    .legend-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 14px;
+      margin-top: 10px;
+      font-size: 0.78rem;
+      color: var(--ink-500);
+    }
+
+
+
+    /* Compact Return Flight Countdown Card on Home */
+    .return-cd-card {
+      background: linear-gradient(145deg, #EFE3D2 0%, #E7D5C1 100%);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--teal-700);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .return-cd-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .return-cd-title {
+      font-family: var(--font-serif);
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--teal-900);
+      margin: 0;
+    }
+    .return-cd-sub {
+      font-size: 0.78rem;
+      color: var(--ink-500);
+      margin: 2px 0 0;
+    }
+    .return-cd-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    .rcd-box {
+      background: #F2E9D9;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 4px;
+      text-align: center;
+    }
+    .rcd-num {
+      font-size: clamp(1.15rem, 3.8vw, 1.5rem);
+      font-weight: 800;
+      color: var(--teal-800);
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+    }
+    .rcd-label {
+      font-size: 0.64rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--taupe-600);
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    /* Home Family Excitement Card */
+    .family-welcome-card {
+      background: linear-gradient(135deg, #EADCC6 0%, #E2D4BC 100%);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--clay-600);
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+
+    .family-welcome-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--teal-900);
+      margin: 0 0 8px;
+    }
+
+    .family-welcome-text {
+      font-size: 0.94rem;
+      color: var(--ink-700);
+      line-height: 1.6;
+      margin: 0 0 12px;
+    }
+
+    .family-names-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .family-pill {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-pill);
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--teal-900);
+    }
+
+    /* Collapsible Flights & Entry inside Resort Tab */
+    .collapse-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+
+    .collapse-summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      user-select: none;
+    }
+
+    .collapse-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .collapse-summary:hover {
+      background: var(--bg-sand-soft);
+    }
+
+    .collapse-chevron {
+      font-size: 0.9rem;
+      color: var(--teal-800);
+      transition: transform 0.2s ease;
+      font-weight: 800;
+    }
+
+    .collapse-card[open] .collapse-chevron {
+      transform: rotate(180deg);
+    }
+
+    .collapse-body {
+      padding: 4px 18px 20px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    @media (min-width: 780px) {
+      .collapse-summary {
+        padding: 20px 24px;
+      }
+      .collapse-body {
+        padding: 8px 24px 24px;
+      }
+    }
+
+    a.btn {
+      text-decoration: none;
+    }
+
+    .alt-club-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+    }
+
+    .alt-club-actions .btn-sm {
+      padding: 4px 9px;
+      font-size: 0.72rem;
+    }
+
+
+    /* =====================================================================
+       PHOTOS TAB, LIGHTBOX & PHOTO SCAVENGER HUNT
+    ===================================================================== */
+
+    .photo-subnav {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .photo-sub-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      border-radius: var(--radius-md);
+      padding: 11px 10px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--ink-700);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: all 0.16s ease;
+    }
+    .photo-sub-btn:hover {
+      border-color: var(--teal-600);
+    }
+    .photo-sub-btn.active {
+      background: var(--teal-800);
+      border-color: var(--teal-800);
+      color: #FAF6F0;
+      box-shadow: var(--shadow-sm);
+    }
+    .photo-subpanel {
+      display: none;
+    }
+    .photo-subpanel.active {
+      display: block;
+    }
+    .upload-form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .upload-form-grid {
+        grid-template-columns: 1fr 200px;
+      }
+    }
+
+    .file-drop-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border: 2px dashed var(--teal-600);
+      border-radius: var(--radius-md);
+      background: var(--teal-50);
+      color: var(--teal-900);
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+    .file-drop-btn:hover {
+      background: var(--teal-100);
+    }
+
+    .photo-privacy-note {
+      font-size: 0.78rem;
+      color: var(--ink-500);
+      margin: 8px 0 0;
+    }
+
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .photo-gallery {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+      }
+    }
+
+    .photo-tile {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .photo-tile:hover {
+      transform: translateY(-2px);
+      border-color: var(--teal-600);
+    }
+    .photo-tile img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      background: var(--bg-sand);
+    }
+    .photo-tile-meta {
+      padding: 8px 10px;
+    }
+    .photo-tile-cap {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-900);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .photo-tile-sub {
+      font-size: 0.7rem;
+      color: var(--taupe-700);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Lightbox Modal */
+    .lightbox-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 18, 16, 0.86);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 110;
+    }
+    .lightbox-backdrop.open {
+      display: flex;
+    }
+    .lightbox-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      max-width: 680px;
+      width: 100%;
+      max-height: 92vh;
+      max-height: 92dvh;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 14px;
+      box-shadow: var(--shadow-lg);
+    }
+    .lightbox-img {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: contain;
+      border-radius: var(--radius-sm);
+      background: #231F1B;
+      display: block;
+    }
+    .lightbox-meta {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Photo Scavenger Hunt */
+
+    .hunt-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 580px) {
+      .hunt-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .hunt-cat-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 14px 0 8px;
+      padding: 0 2px;
+    }
+    .hunt-cat-head:first-child {
+      margin-top: 0;
+    }
+    .hunt-cat-title {
+      font-family: var(--font-serif);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--teal-900);
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .hunt-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .hunt-card {
+      background: var(--bg-sand-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+    .hunt-card.done {
+      border-color: var(--sage-600);
+      background: var(--sage-100);
+    }
+    .hunt-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .hunt-title {
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: var(--teal-900);
+      margin: 0;
+    }
+    .hunt-prompt {
+      font-size: 0.8rem;
+      color: var(--ink-500);
+      margin: 2px 0 0;
+    }
+    .hunt-slots {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .hunt-slot {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+    .hunt-slot-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--taupe-700);
+    }
+    .hunt-slot-preview {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 7px;
+      object-fit: cover;
+      background: var(--bg-sand);
+      cursor: pointer;
+      display: block;
+    }
+    .hunt-slot-empty {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 7px;
+      border: 1px dashed var(--border);
+      background: var(--bg-sand);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 0.72rem;
+      color: var(--ink-500);
+      padding: 6px;
+      gap: 4px;
+    }
+    .hunt-slot-actions {
+      display: flex;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .hunt-slot-actions .btn-sm {
+      padding: 4px 8px;
+      font-size: 0.72rem;
+      flex: 1;
+      text-align: center;
+    }
+    .hunt-links {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.76rem;
+      color: var(--ink-500);
+    }
+    .hunt-links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 5px;
+    }
+    .hunt-links-row a {
+      font-size: 0.72rem;
+      padding: 4px 9px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      color: var(--teal-800);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .hunt-links-row a:hover {
+      background: var(--teal-50);
+      border-color: var(--teal-600);
+    }
+
+
+    /* WhatsApp Group Quick-Connect Card */
+    .wa-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--sage-600);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 16px;
+    }
+
+    .wa-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-top: 10px;
+    }
+
+    .wa-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .wa-form .text-input {
+      flex: 1 1 220px;
+      min-width: 0;
+    }
+
+    .btn-sage {
+      background: var(--sage-600);
+      color: #FAF6F0;
+    }
+    .btn-sage:hover {
+      background: var(--sage-700);
+    }
+
+    /* Explore Transport Quick Bar */
+    .transport-bar {
+      background: linear-gradient(135deg, #F0D9CA 0%, #E7DAC5 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .transport-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+
+    /* =====================================================================
+       DINNERS (RESERVATIONS) TAB
+    ===================================================================== */
+    .dinner-spotlight {
+      background:
+        repeating-linear-gradient(
+          92deg,
+          rgba(255, 210, 168, 0.05) 0px,
+          rgba(255, 210, 168, 0.05) 2px,
+          transparent 2px,
+          transparent 14px,
+          rgba(32, 11, 4, 0.12) 14px,
+          rgba(32, 11, 4, 0.12) 17px,
+          transparent 17px,
+          transparent 32px
+        ),
+        linear-gradient(135deg, #3D1A0C 0%, #6B2A12 48%, #B84312 100%);
+      color: #FAF6F0;
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .dinner-spotlight::after {
+      content: "";
+      position: absolute;
+      right: -28px;
+      bottom: -36px;
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      background: rgba(184, 107, 75, 0.28);
+      pointer-events: none;
+    }
+    .dinner-spotlight-inner {
+      position: relative;
+      z-index: 1;
+    }
+    .dinner-spotlight-title {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      margin: 6px 0 4px;
+      color: #FAF6F0;
+    }
+    .dinner-spotlight-meta {
+      font-size: 0.86rem;
+      color: rgba(250, 246, 240, 0.9);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      margin-top: 6px;
+    }
+    .dinner-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .dinner-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .dinner-card.is-tonight {
+      border: 2px solid var(--teal-700);
+      background: #EFE0D3;
+    }
+    .dinner-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .dinner-date {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--teal-900);
+      margin: 0;
+    }
+    .dinner-night-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--taupe-700);
+      margin-top: 2px;
+    }
+    .dinner-summary {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--ink-900);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .dinner-venue {
+      font-weight: 800;
+      font-size: 0.96rem;
+      color: var(--teal-900);
+    }
+    .dinner-meta-row {
+      font-size: 0.81rem;
+      color: var(--ink-700);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+    }
+    .dinner-notes {
+      font-size: 0.8rem;
+      color: var(--ink-500);
+      background: var(--bg-sand-soft);
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      margin-top: 4px;
+    }
+    .dinner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .dinner-edit-form {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 600px) {
+      .dinner-edit-form {
+        grid-template-columns: 1fr 145px;
+      }
+      .dinner-edit-form .span-2 {
+        grid-column: span 2;
+      }
+    }
+    .dinner-field-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--taupe-700);
+      margin-bottom: 3px;
+    }
+    .dinner-input, .dinner-select {
+      width: 100%;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: #E8DCC7;
+      padding: 0 11px;
+      font-size: 16px;
+      outline: none;
+    }
+    .dinner-input:focus, .dinner-select:focus {
+      border-color: var(--teal-700);
+      box-shadow: 0 0 0 3px rgba(184, 67, 18, 0.18);
+    }
+
+    /* =====================================================================
+       TOAST & MODAL
+    ===================================================================== */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(var(--nav-h) + env(safe-area-inset-bottom) + 14px);
+      transform: translateX(-50%) translateY(16px);
+      background: var(--teal-900);
+      color: #FAF6F0;
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 90;
+      white-space: nowrap;
+      max-width: calc(100vw - 32px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    @media (min-width: 780px) {
+      .toast {
+        bottom: 24px;
+      }
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(43, 38, 33, 0.48);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      max-width: 390px;
+      width: 100%;
+      padding: 20px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal h3 {
+      font-family: var(--font-serif);
+      margin: 0 0 8px;
+      color: var(--teal-900);
+    }
+
+    .modal p {
+      font-size: 0.88rem;
+      color: var(--ink-500);
+      margin: 0 0 18px;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 24px 12px;
+      color: var(--ink-500);
+      font-size: 0.88rem;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-md);
+      background: var(--bg-sand-soft);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================ HEADER ============================ -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </div>
+          <div>
+            <h1 class="brand-title">Bali Mayhem</h1>
+            <div class="brand-sub">Nusa Dua · 29 Dec 2026 – 11 Jan 2027 (13 Nights)</div>
+          </div>
+        </div>
+        <div class="offline-pill" title="Zero external requests — saved locally on this device">
+          <span class="offline-dot"></span>
+          Offline Ready
+        </div>
+      </div>
+
+      <nav class="desktop-nav" id="desktopNav" aria-label="Primary navigation"></nav>
+    </div>
+  </header>
+
+  <!-- ============================ MAIN ============================ -->
+  <main class="main" id="appMain">
+
+    <!-- 1. HOME TAB (Clean Countdown + Family Excitement) -->
+    <section class="tab-panel active" id="tab-home" aria-label="Home Countdown">
+      <div class="countdown-hero" id="countdownHero">
+        <div class="countdown-eyebrow" id="cdEyebrow">Countdown to Bali</div>
+        <h2 class="countdown-heading" id="cdHeading">Bali Mayhem</h2>
+        <p class="countdown-sub" id="cdSub">Paradisus by Meliá Bali · Tue 29 Dec 2026 – Mon 11 Jan 2027</p>
+
+        <div class="countdown-grid" id="cdGrid">
+          <div class="cd-box"><div class="cd-num" id="cdDays">--</div><div class="cd-label">Days</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdHours">--</div><div class="cd-label">Hours</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdMins">--</div><div class="cd-label">Mins</div></div>
+          <div class="cd-box"><div class="cd-num" id="cdSecs">--</div><div class="cd-label">Secs</div></div>
+        </div>
+
+        <div class="trip-meta-strip">
+          <span>29 Dec 2026 – 11 Jan 2027</span>
+          <span>13 Nights · Paradisus by Meliá Bali</span>
+          <span>Nusa Dua, Bali</span>
+        </div>
+      </div>
+
+      <div class="family-welcome-card">
+        <h3 class="family-welcome-title">Get Excited — Bali Is Almost Here! 🌴</h3>
+        <p class="family-welcome-text">
+          Warm lagoon pools, beachside sunsets, spa afternoons, and 13 unforgettable nights at
+          <strong>Paradisus by Meliá Bali</strong> await. Pack your favourite shades and get ready for an easy,
+          sun-soaked family escape from <strong>29 Dec – 11 Jan</strong>!
+        </p>
+        <div class="family-names-row">
+          <span class="family-pill">Beach Days</span>
+          <span class="family-pill">Lagoon Pools</span>
+          <span class="family-pill">Sunsets</span>
+          <span class="family-pill">Family Time</span>
+        </div>
+      </div>
+
+      <div class="wa-card" id="waGroupCard">
+        <div class="card-header" style="margin-bottom:8px;">
+          <div>
+            <h3 class="card-title">Group WhatsApp</h3>
+            <p class="card-subtitle">One-tap access to the Bali Mayhem group chat</p>
+          </div>
+          <span class="badge badge-sage" id="waStatusBadge">Linked</span>
+        </div>
+
+        <div id="waConnectedView">
+          <div class="wa-actions">
+            <a class="btn btn-sage" id="waOpenLink" href="https://chat.whatsapp.com/FsWcntVmQkCGSUM6GZO49j?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">Open Group WhatsApp</a>
+          </div>
+        </div>
+
+        <details id="waEditDetails" style="margin-top:10px;">
+          <summary style="cursor:pointer;font-size:0.78rem;font-weight:600;color:var(--ink-500);user-select:none;list-style:none;">
+            ⚙ Update or replace link
+          </summary>
+          <div id="waSetupView" style="margin-top:8px;">
+            <form class="wa-form" id="waSaveForm">
+              <input type="url" class="text-input" id="waUrlInput" placeholder="Paste https://chat.whatsapp.com/..." aria-label="Group WhatsApp invite link" />
+              <button class="btn btn-sm btn-primary" type="submit">Save Link</button>
+            </form>
+            <div class="wa-actions" style="margin-top:8px;">
+              <button class="btn btn-sm btn-outline" type="button" id="waResetBtn">Reset Default</button>
+              <button class="btn btn-sm btn-danger-outline" type="button" id="waClearBtn">Clear</button>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 2. RESORT TAB -->
+    <section class="tab-panel" id="tab-resort" aria-label="Resort Stay Details">
+      <div class="resort-hero">
+        <span class="badge" style="background:rgba(252,249,244,0.18);color:#FAF6F0;">Booked Stay · 13 Nights</span>
+        <h2 class="resort-name">Paradisus by Meliá Bali</h2>
+        <div style="font-size:0.9rem;color:rgba(250,246,240,0.92);">Nusa Dua, Bali · 29 Dec 2026 – 11 Jan 2027</div>
+        <div class="resort-meta">
+          <span>~12 km (20–25 min) from DPS airport</span>
+          <span>1–2 min walk to Nusa Dua Beach</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Essential Details</h3>
+          <span class="badge badge-sand">ITDC Nusa Dua</span>
+        </div>
+
+        <div class="info-row">
+          <div>
+            <div class="info-label">Address (Show Driver)</div>
+            <div class="info-value">Kawasan Pariwisata ITDC Lot N1, Jl. Nusa Dua, Benoa, Badung, Bali 80363</div>
+          </div>
+          <button class="btn btn-sm btn-outline" type="button" data-copy="Paradisus by Melia Bali, Kawasan Pariwisata ITDC Lot N1, Jl. Nusa Dua, Benoa, Badung, Bali 80363">Copy</button>
+        </div>
+
+        <div class="info-row">
+          <div>
+            <div class="info-label">Phone</div>
+            <div class="info-value">+62 361 771 510</div>
+          </div>
+          <button class="btn btn-sm btn-outline" type="button" data-copy="+62 361 771 510">Copy</button>
+        </div>
+
+        <div class="info-row">
+          <div>
+            <div class="info-label">Stay Window</div>
+            <div class="info-value">Tue 29 Dec 2026 – Mon 11 Jan 2027 (13 nights)</div>
+          </div>
+          <span class="badge badge-teal">Confirmed</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Highlights &amp; Amenities</h3>
+            <p class="card-subtitle">Resort overview</p>
+          </div>
+        </div>
+
+        <div class="amenity-grid">
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">🍹</div>
+            <div>
+              <div class="amenity-title">All-Inclusive Dining &amp; Drinks</div>
+              <div class="amenity-desc">All-inclusive dining across resort venues with free-flow drinks throughout your stay.</div>
+            </div>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">🏊</div>
+            <div>
+              <div class="amenity-title">Winding Lagoon Pools</div>
+              <div class="amenity-desc">Expansive lagoon-style swimming pools winding through lush tropical gardens.</div>
+            </div>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">👨‍👩‍👧‍👦</div>
+            <div>
+              <div class="amenity-title">Family Concierge</div>
+              <div class="amenity-desc">Themed family rooms, kids' club, and playground for easy family days.</div>
+            </div>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">🌴</div>
+            <div>
+              <div class="amenity-title">The Reserve (16+ Enclave)</div>
+              <div class="amenity-desc">Adults-only sanctuary featuring a private pool and dedicated beach area.</div>
+            </div>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">🧘</div>
+            <div>
+              <div class="amenity-title">YHI Spa &amp; Wellness</div>
+              <div class="amenity-desc">Yoga sessions, sound baths, and relaxing spa treatments.</div>
+            </div>
+          </div>
+          <div class="amenity-card">
+            <div class="amenity-icon" aria-hidden="true">🎨</div>
+            <div>
+              <div class="amenity-title">Cultural Workshops</div>
+              <div class="amenity-desc">Hands-on Balinese experiences including batik painting and canang sari making.</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--border-soft);">
+          <div class="info-label">On-Site Restaurants</div>
+          <div class="dining-chips">
+            <span class="dining-chip">Tokimeku Japanese</span>
+            <span class="dining-chip">Samira Middle East</span>
+            <span class="dining-chip">Peseta Spanish</span>
+            <span class="dining-chip">Arum Asian</span>
+            <span class="dining-chip">Malva Buffet</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card card-sand">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Personal Stay Notes</h3>
+            <p class="card-subtitle">Jot down booking confirmation number, room type, or restaurant reservations</p>
+          </div>
+          <span class="save-status" id="notesStatus">Ready offline</span>
+        </div>
+        <textarea
+          id="resortNotes"
+          class="notes-area"
+          placeholder="Example:&#10;• Confirmation #: ...&#10;• Room type: ...&#10;• Airport transfer contact: ...&#10;• Restaurant bookings: ..."
+          aria-label="Personal stay notes"
+        ></textarea>
+      </div>
+    </section>
+
+    <!-- 3. EXPLORE TAB (Outside the Resort) -->
+    <section class="tab-panel" id="tab-explore" aria-label="Explore Outside the Resort">
+      <div class="transport-bar">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          <div>
+            <h3 class="card-title" style="font-size:1.05rem;">Getting Around · Taxis &amp; Rides</h3>
+            <p class="card-subtitle">Official MyBluebird booking (Fixed Price / Advance Booking) or Gojek</p>
+          </div>
+          <span class="badge badge-teal">Transport</span>
+        </div>
+        <div class="transport-actions">
+          <a class="btn btn-sm btn-primary" href="https://www.bluebirdgroup.com/mybluebird" target="_blank" rel="noopener noreferrer" data-ride-app="bluebird">Book MyBluebird</a>
+          <a class="btn btn-sm btn-clay" href="https://www.gojek.com/en-id/gocar" target="_blank" rel="noopener noreferrer" data-ride-app="gojek">Open Gojek</a>
+        </div>
+        <p style="font-size:0.74rem;color:var(--ink-500);margin:8px 0 0;">Opens native apps on Android or App Store (&ldquo;Open&rdquo;) on iPhone. If previewing inside an embedded viewer, open the hosted link in <strong>Chrome</strong> to launch Gojek &amp; MyBluebird directly.</p>
+      </div>
+
+      <div class="card card-sand">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Outside the Resort</h3>
+            <p class="card-subtitle">Nearby marts, spas, shopping &amp; beach clubs around Nusa Dua and South Bali</p>
+          </div>
+          <span class="badge badge-clay" id="exploreSavedBadge">0 Saved</span>
+        </div>
+        <div class="pill-group" id="exploreFilters">
+          <button class="filter-pill active" type="button" data-efilter="all">All Spots</button>
+          <button class="filter-pill" type="button" data-efilter="saved">Saved Favorites</button>
+        </div>
+      </div>
+
+      <div id="exploreContainer"></div>
+
+      <div class="card card-sand">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Explore Notes &amp; Ideas</h3>
+            <p class="card-subtitle">Save driver quotes, spa booking times, or places to check out</p>
+          </div>
+          <span class="save-status" id="exploreNotesStatus">Ready offline</span>
+        </div>
+        <textarea
+          id="exploreNotes"
+          class="notes-area"
+          placeholder="Example:&#10;• Book Carla Spa massage for Wed afternoon&#10;• Pick up snacks & extra water at Pepito Siligita&#10;• Sundays Beach Club pass — go early!"
+          aria-label="Explore notes"
+        ></textarea>
+      </div>
+    </section>
+
+    <!-- 3B. DINNERS TAB (13-Night Reservations Planner) -->
+    <section class="tab-panel" id="tab-dinners" aria-label="Dinner Reservations">
+      <div class="dinner-spotlight" id="dinnerSpotlight"></div>
+
+      <div class="card card-sand">
+        <div class="card-header" style="margin-bottom:8px;">
+          <div>
+            <h3 class="card-title">13 Nights of Dinners</h3>
+            <p class="card-subtitle">Tue 29 Dec 2026 – Sun 10 Jan 2027 · Check-out / fly home Mon 11 Jan</p>
+          </div>
+          <span class="badge badge-sage" id="dinnersBookedBadge">13 / 13 Confirmed</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+          <a class="btn btn-sm btn-sage" id="dinnersShareAllWa" href="https://wa.me/" target="_blank" rel="noopener noreferrer">Share Plan to WhatsApp</a>
+          <button class="btn btn-sm btn-outline" type="button" id="dinnersCopyAllBtn">Copy Full Plan</button>
+        </div>
+        <div role="note" style="margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(184,67,18,0.10);border:1px solid rgba(184,67,18,0.28);border-left:4px solid var(--clay-600);font-size:0.82rem;line-height:1.45;color:var(--ink-900);">
+          <strong>Table hold policy:</strong> Please arrive on time — reserved tables are only held for up to 15 minutes after the scheduled reservation time.
+        </div>
+        <p style="font-size:0.76rem;color:var(--ink-500);margin:8px 0 0;">
+          All 13 resort dinner reservations at <strong>Paradisus by Meliá Bali</strong> are pre-loaded below. Tap <strong>Edit</strong> on any night to update details — saved offline on this device.
+        </p>
+      </div>
+
+      <div class="dinner-list" id="dinnersList"></div>
+    </section>
+
+    <!-- 4. WEATHER TAB -->
+    <section class="tab-panel" id="tab-weather" aria-label="Nusa Dua Weather Forecast">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Nusa Dua Weather Snapshot</h3>
+            <p class="card-subtitle">Forecast snapshot pulled 23 Dec 2026 + typical wet-season averages (cached offline)</p>
+          </div>
+          <span class="badge badge-ochre">Cached Offline</span>
+        </div>
+
+        <div class="avg-grid">
+          <div class="avg-tile">
+            <div class="avg-label">Typical High</div>
+            <div class="avg-val">28–30°C</div>
+            <div class="avg-note">Warm &amp; humid</div>
+          </div>
+          <div class="avg-tile">
+            <div class="avg-label">Typical Low</div>
+            <div class="avg-val">25–26°C</div>
+            <div class="avg-note">Balmy evenings</div>
+          </div>
+          <div class="avg-tile">
+            <div class="avg-label">Sea Temp</div>
+            <div class="avg-val">~29°C</div>
+            <div class="avg-note">Ideal for swimming</div>
+          </div>
+          <div class="avg-tile">
+            <div class="avg-label">Sunshine</div>
+            <div class="avg-val">8–9 hrs/day</div>
+            <div class="avg-note">Sunny breaks daily</div>
+          </div>
+          <div class="avg-tile">
+            <div class="avg-label">UV Index</div>
+            <div class="avg-val">10+ (Very High)</div>
+            <div class="avg-note">Even when cloudy</div>
+          </div>
+          <div class="avg-tile">
+            <div class="avg-label">Rain Pattern</div>
+            <div class="avg-val">Wet Season</div>
+            <div class="avg-note">Often brief or late PM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Extended Forecast (29 Dec – 5 Jan)</h3>
+            <p class="card-subtitle">High / Low in °C · Snapshot pulled 23 Dec 2026</p>
+          </div>
+        </div>
+        <div class="forecast-list" id="forecastList"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="card-title">Practical Weather Tips</h3>
+        </div>
+        <div class="tips-grid">
+          <div class="tip-box"><span>🧴</span><div><strong>Reef-safe sunscreen:</strong> UV stays 10+ even under overcast skies — reapply after lagoon and ocean dips.</div></div>
+          <div class="tip-box"><span>👕</span><div><strong>Breathable fabrics:</strong> Pack lightweight singlets, linen blends, and quick-dry shorts for warm, humid days.</div></div>
+          <div class="tip-box"><span>☔</span><div><strong>Light wet-weather gear:</strong> A compact umbrella or packable rain jacket handles passing tropical showers easily.</div></div>
+          <div class="tip-box"><span>💧</span><div><strong>Stay hydrated:</strong> Keep refillable water bottles handy around the pool, beach, and afternoon walks.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5B. PHOTOS TAB (Offline Trip Album via IndexedDB) -->
+    <section class="tab-panel" id="tab-photos" aria-label="Trip Photos and Photo Hunt">
+      <div class="photo-subnav" id="photoSubNav">
+        <button class="photo-sub-btn active" type="button" data-psub="album"><span>🖼️</span><span>Trip Album</span></button>
+        <button class="photo-sub-btn" type="button" data-psub="hunt"><span>📸</span><span>Photo Hunt</span></button>
+      </div>
+      <div class="photo-subpanel active" id="psub-album">
+      <div class="card card-sand">
+        <div class="card-header">
+          <div>
+            <h3 class="card-title">Trip Photo Album</h3>
+            <p class="card-subtitle">Snap or add Bali memories offline — saved on this device</p>
+          </div>
+          <span class="badge badge-teal" id="photosCountBadge">0 Photos</span>
+        </div>
+
+        <div id="idbWarning" style="display:none;margin-bottom:10px;padding:10px 12px;border-radius:var(--radius-sm);background:var(--clay-100);color:var(--clay-700);font-size:0.82rem;font-weight:600;">
+          Offline photo storage (IndexedDB) appears blocked in this browser window. Photos can be previewed while open, or try opening the saved HTML directly in Safari/Chrome.
+        </div>
+
+        <div class="upload-form-grid" style="margin-bottom:10px;">
+          <input type="text" class="text-input" id="photoCaptionInput" placeholder="Optional caption (e.g. Lagoon sunset!)" />
+          <select class="select-input" id="photoLocationSelect" aria-label="Photo location">
+            <option value="Paradisus by Meliá">Paradisus by Meliá</option>
+            <option value="Nusa Dua Beach">Nusa Dua Beach</option>
+            <option value="Bali Collection">Bali Collection</option>
+            <option value="Carla Spa">Carla Spa</option>
+            <option value="Sundays Beach Club">Sundays Beach Club</option>
+            <option value="Kuta">Kuta</option>
+            <option value="Seminyak">Seminyak</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <label class="file-drop-btn" for="photoFileInput">
+          <span>📷</span>
+          <span>Tap to Snap or Upload Photos</span>
+          <input id="photoFileInput" type="file" accept="image/*" multiple style="display:none;" />
+        </label>
+
+        <p class="photo-privacy-note">Photos are compressed automatically and stay privately on this device until you download or share them.</p>
+      </div>
+
+      <div class="card">
+        <div class="pill-group" id="photoFilters" style="margin-bottom:12px;"></div>
+        <div id="photoGalleryContainer"></div>
+      </div>
+      </div>
+      <div class="photo-subpanel" id="psub-hunt">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Resort Photo Hunt</h3>
+              <p class="card-subtitle">12 fun photo spots around Paradisus by Meliá Bali — snap &amp; collect them all</p>
+            </div>
+            <span class="badge badge-sage" id="huntProgressBadge">0 / 12 Spots Found</span>
+          </div>
+          <div class="progress-wrap"><div class="progress-fill" id="huntProgressFill" style="width:0%"></div></div>
+          <div id="huntCompleteBanner" style="display:none;margin-top:12px;padding:12px 14px;border-radius:var(--radius-sm);background:var(--sage-100);border:1px solid var(--sage-600);color:var(--sage-700);font-weight:800;font-size:0.9rem;text-align:center;">
+            🏆 Scavenger Hunt Complete — All 12 Paradisus Spots Captured!
+          </div>
+          <div class="pill-group" id="huntFilters" style="margin:12px 0 14px;"></div>
+          <p class="photo-privacy-note" style="margin:0 0 12px;">Photos compress automatically and stay privately on this device in IndexedDB.</p>
+          <div class="hunt-list" id="huntList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. GAMES TAB (Wave Surfer, Bahasa Match, Breeze Catcher) -->
+    <section class="tab-panel" id="tab-games" aria-label="Offline Flight Games">
+      <div class="game-selector">
+        <button class="game-tab-btn active" type="button" data-game="surfer">
+          <span class="game-tab-emoji">🏄</span>
+          <span class="game-tab-name">Wave Surfer</span>
+        </button>
+        <button class="game-tab-btn" type="button" data-game="memory">
+          <span class="game-tab-emoji">🗣️</span>
+          <span class="game-tab-name">Bahasa Match</span>
+        </button>
+        <button class="game-tab-btn" type="button" data-game="catcher">
+          <span class="game-tab-emoji">🥥</span>
+          <span class="game-tab-name">Breeze Catcher</span>
+        </button>
+      </div>
+
+      <!-- Game 1: Bali Wave Surfer (NEW) -->
+      <div class="game-panel active" id="game-surfer">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Bali Wave Surfer</h3>
+              <p class="card-subtitle">Glide across ocean lanes — collect frangipanis &amp; shells, dodge hazards</p>
+            </div>
+            <span class="badge badge-clay" id="surferBest">High Score: 0</span>
+          </div>
+
+          <div class="game-hud">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="badge badge-teal" id="surferScore">Score: 0</span>
+              <span class="badge badge-clay" id="surferHearts">❤️❤️❤️</span>
+              <span class="badge badge-sage" id="surferCombo">x1</span>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button class="btn btn-sm btn-outline" type="button" id="surferPauseBtn" disabled>Pause</button>
+              <button class="btn btn-sm btn-primary" type="button" id="surferStartBtn">Start</button>
+            </div>
+          </div>
+
+          <div class="canvas-shell">
+            <canvas id="surferCanvas" class="game-canvas" width="560" height="360"></canvas>
+            <div class="canvas-overlay" id="surferOverlay">
+              <div style="font-size:2rem;">🏄🌊</div>
+              <div style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;" id="surferOverlayTitle">Catch the Nusa Dua Swell!</div>
+              <div style="font-size:0.84rem;max-width:310px;opacity:0.92;" id="surferOverlayDesc">Tap left/right lanes, use the buttons below, or press Arrow keys to carve between the 3 waves.</div>
+              <button class="btn btn-clay" type="button" id="surferOverlayStartBtn">Paddle Out</button>
+            </div>
+          </div>
+
+          <div class="touch-controls">
+            <button class="btn btn-outline" type="button" id="surferLeftBtn">◀ Carve Left</button>
+            <button class="btn btn-outline" type="button" id="surferRightBtn">Carve Right ▶</button>
+          </div>
+
+          <div class="legend-row">
+            <span>🌸 +10</span>
+            <span>⭐ +15</span>
+            <span>🐚 +25</span>
+            <span>Dodge: 🦀 🥥 🛟 ⛈️ (3 hearts)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game 2: Bahasa Phrase Match -->
+      <div class="game-panel" id="game-memory">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Bahasa Phrase Match</h3>
+              <p class="card-subtitle">Pair Indonesian travel phrases with their English meaning</p>
+            </div>
+            <span class="badge badge-teal" id="memBest">Best: --</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="badge badge-sand" id="memMoves">Moves: 0</span>
+              <span class="badge badge-sand" id="memPairs">Pairs: 0 / 8</span>
+              <span class="badge badge-sand" id="memTimer">0:00</span>
+            </div>
+            <button class="btn btn-sm btn-outline" type="button" id="memRestartBtn">New Game</button>
+          </div>
+          <div class="memory-grid" id="memoryGrid"></div>
+          <div id="memWinBanner" style="display:none;text-align:center;padding:12px;border-radius:var(--radius-sm);background:var(--sage-100);color:var(--sage-700);font-weight:700;font-size:0.9rem;"></div>
+        </div>
+      </div>
+
+      <!-- Game 3: Bali Breeze Catcher -->
+      <div class="game-panel" id="game-catcher">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Bali Breeze Catcher</h3>
+              <p class="card-subtitle">Catch tropical goodies &amp; dodge storm clouds for 60 seconds</p>
+            </div>
+            <span class="badge badge-clay" id="catcherBest">High Score: 0</span>
+          </div>
+
+          <div class="game-hud">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <span class="badge badge-teal" id="catcherScore">Score: 0</span>
+              <span class="badge badge-ochre" id="catcherTime">60s</span>
+              <span class="badge badge-sage" id="catcherCombo">x1</span>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button class="btn btn-sm btn-outline" type="button" id="catcherPauseBtn" disabled>Pause</button>
+              <button class="btn btn-sm btn-primary" type="button" id="catcherStartBtn">Start</button>
+            </div>
+          </div>
+
+          <div class="canvas-shell">
+            <canvas id="catcherCanvas" class="game-canvas" width="560" height="360"></canvas>
+            <div class="canvas-overlay" id="catcherOverlay">
+              <div style="font-size:2rem;">🧺🌴</div>
+              <div style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;" id="overlayTitle">Ready to Catch the Breeze?</div>
+              <div style="font-size:0.84rem;max-width:300px;opacity:0.92;" id="overlayDesc">Drag on the screen, tap Left/Right buttons, or use arrow keys to move your beach basket.</div>
+              <button class="btn btn-clay" type="button" id="overlayStartBtn">Play 60s Round</button>
+            </div>
+          </div>
+
+          <div class="touch-controls">
+            <button class="btn btn-outline" type="button" id="moveLeftBtn">◀ Left</button>
+            <button class="btn btn-outline" type="button" id="moveRightBtn">Right ▶</button>
+          </div>
+
+          <div class="legend-row">
+            <span>🥥 +10</span>
+            <span>🧴 +15</span>
+            <span>🕶️ +15</span>
+            <span>🥤 +20</span>
+            <span>🛂 +25</span>
+            <span>⛈️ -15 (resets combo)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================ MOBILE NAV ============================ -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"></nav>
+
+  <!-- ============================ TOAST & MODAL ============================ -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox-card">
+      <img id="lightboxImg" class="lightbox-img" src="" alt="Trip photo" />
+      <div class="lightbox-meta">
+        <div style="min-width:0;flex:1;">
+          <div id="lightboxCap" style="font-weight:800;font-size:0.95rem;color:var(--teal-900);"></div>
+          <div id="lightboxSub" style="font-size:0.78rem;color:var(--taupe-700);margin-top:2px;"></div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <a id="lightboxDownload" class="btn btn-sm btn-primary" href="#" download="bali-photo.jpg">Download</a>
+          <button id="lightboxDelete" class="btn btn-sm btn-danger-outline" type="button">Delete</button>
+          <button id="lightboxClose" class="btn btn-sm btn-outline" type="button">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <h3 id="modalTitle">Confirm Action</h3>
+      <p id="modalMessage">Are you sure?</p>
+      <div class="modal-actions">
+        <button class="btn btn-outline" type="button" id="modalCancel">Cancel</button>
+        <button class="btn btn-clay" type="button" id="modalConfirm">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      /* ===================================================================
+         1. CONFIG & DATA REGISTRY
+      =================================================================== */
+      const STORAGE_KEY = "bali_family_trip_2026_v1";
+
+      const TRIP_CONFIG = {
+        tripStartISO:       "2026-12-29T11:10:00+11:00",
+        returnDayStartISO:  "2027-01-11T00:00:00+08:00",
+        tripEndISO:         "2027-01-12T00:00:00+11:00",
+        totalDaysInclusive: 14
+      };
+
+      const ICONS = {
+        home: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"></path><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"></path></svg>`,
+        resort: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path><path d="M9 12h6"></path><path d="M9 16h6"></path></svg>`,
+        explore: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>`,
+        dinners: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg>`,
+        weather: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2M4.93 4.93l1.41 1.41M20 12h2M17.66 6.34l1.41-1.41"></path><path d="M17.5 19H7a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17.2 9.5 3.5 3.5 0 0 1 17.5 19Z"></path></svg>`,
+        photos: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>`,
+        games: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"></rect><path d="M6 12h4M8 10v4"></path><circle cx="15" cy="11" r="1"></circle><circle cx="18" cy="13" r="1"></circle></svg>`,
+        check: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`,
+        trash: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path><path d="M10 11v6M14 11v6"></path></svg>`
+      };
+
+      const TABS = [
+        { id: "home",    label: "Home",    icon: ICONS.home },
+        { id: "resort",  label: "Resort",  icon: ICONS.resort },
+        { id: "explore", label: "Explore", icon: ICONS.explore },
+        { id: "dinners", label: "Dinners", icon: ICONS.dinners },
+        { id: "weather", label: "Weather", icon: ICONS.weather },
+        { id: "photos",  label: "Photos",  icon: ICONS.photos },
+        { id: "games",   label: "Games",   icon: ICONS.games }
+      ];
+
+      /* -------------------------------------------------------------------
+         EXPLORE DATA (Strictly no Hardy's Malls Nusa Dua)
+      ------------------------------------------------------------------- */
+      const EXPLORE_SECTIONS = [
+        {
+          id: "marts",
+          title: "Mini Marts & Convenience Runs",
+          subtitle: "Nusa Dua & surrounds",
+          emoji: "🛒",
+          items: [
+            {
+              id: "ex_uncle_jo",
+              name: "Uncle Jo Market (Bali Collection)",
+              hours: "Daily 9 AM–10 PM / 10 AM–11 PM",
+              distance: "Inside Bali Collection (walk / shuttle)",
+              desc: "Closest resort convenience option for snacks, cold drinks, and quick everyday essentials.",
+              copy: "Uncle Jo Market, Bali Collection, ITDC Nusa Dua"
+            },
+            {
+              id: "ex_pepito_siligita",
+              name: "Pepito Express Siligita",
+              hours: "Daily 7 AM–11 PM",
+              distance: "Jl. Siligita No. 8A · Just outside ITDC gate",
+              desc: "Great for cold drinks, snacks, fresh fruit, bakery items, and travel basics.",
+              copy: "Pepito Express Siligita, Jl. Siligita No. 8A, Nusa Dua"
+            },
+            {
+              id: "ex_pepito_benoa",
+              name: "Pepito Express Tanjung Benoa",
+              hours: "Daily 7 AM–11 PM",
+              distance: "Jl. Pratama No. 34 · Near Benoa / Carla Spa",
+              desc: "Convenient quick stop to pair with a spa visit or coastal drive.",
+              copy: "Pepito Express Tanjung Benoa, Jl. Pratama No. 34, Benoa"
+            },
+            {
+              id: "ex_pepito_market",
+              name: "Pepito Market Nusa Dua",
+              hours: "Daily 7 AM–11 PM",
+              distance: "Jl. Bypass Ngurah Rai",
+              desc: "Full supermarket for larger stock-ups and imported / Western brands.",
+              copy: "Pepito Market Nusa Dua, Jl. Bypass Ngurah Rai"
+            },
+            {
+              id: "ex_coco",
+              name: "Coco Supermarket Siligita",
+              hours: "Daily 7 AM–11 PM",
+              distance: "Siligita area, Nusa Dua",
+              desc: "Reliable spot for everyday groceries and fresh food.",
+              copy: "Coco Supermarket Siligita, Nusa Dua"
+            },
+            {
+              id: "ex_clandys",
+              name: "Clandy's Nusa Dua",
+              hours: "Daily 7 AM–10 PM",
+              distance: "Jl. Kuruksetra, Nusa Dua",
+              desc: "Budget-friendly local brands, snacks, and toiletries.",
+              copy: "Clandy's Nusa Dua, Jl. Kuruksetra"
+            }
+          ]
+        },
+        {
+          id: "spas",
+          title: "Massage & Spas",
+          subtitle: "Great-value off-resort treatments",
+          emoji: "💆",
+          items: [
+            {
+              id: "ex_carla_nd",
+              name: "Carla Spa Nusa Dua",
+              hours: "Daily 9:00 AM – 11:00 PM",
+              distance: "Jl. Pratama, Benoa · ~10 min drive",
+              phone: "+62 851 0089 3233",
+              badge: "4.8–4.9/5 Rated",
+              desc: "Known for affordable, well-reviewed traditional Balinese massages, reflexology, and treatments — great value compared to resort spas.",
+              copy: "Carla Spa Nusa Dua, Jl. Pratama, Benoa"
+            },
+            {
+              id: "ex_carla_pratama",
+              name: "Carla Spa Pratama",
+              hours: "Daily 9:00 AM – 11:00 PM",
+              distance: "Jl. Pratama No. 85, Benoa · ~10 min drive",
+              phone: "+62 851 0089 8881",
+              badge: "Sister Branch",
+              desc: "Nearby alternative branch if Nusa Dua is booked out — same strong value menu for massages and reflexology.",
+              copy: "Carla Spa Pratama, Jl. Pratama No. 85, Benoa"
+            }
+          ]
+        },
+        {
+          id: "shopping",
+          title: "Shopping Areas",
+          subtitle: "Resort complexes, art stalls & day-trip spots",
+          emoji: "🛍️",
+          items: [
+            {
+              id: "ex_bali_collection",
+              name: "Bali Collection (ITDC Nusa Dua)",
+              hours: "Daily 10 AM – 10 PM",
+              distance: "Walking / shuttle distance",
+              desc: "Leafy open-air complex with SOGO department store (great A/C break), surf outlets (Quiksilver, Billabong), Batik Keris, dining, and live music.",
+              copy: "Bali Collection, ITDC Nusa Dua"
+            },
+            {
+              id: "ex_pasar_seni",
+              name: "Pasar Seni / Mengiat Beach Art Shops",
+              hours: "Daily 8 AM – 7 PM",
+              distance: "Jl. Pantai Mengiat · Nusa Dua beachfront",
+              desc: "Beachside stalls for sarongs, rattan bags, summer dresses, and souvenirs. Friendly bargaining welcome.",
+              copy: "Pasar Seni, Jl. Pantai Mengiat, Nusa Dua"
+            },
+            {
+              id: "ex_daytrip_shop",
+              name: "Day-Trip Shopping (Kuta / Jimbaran / Seminyak / Ubud)",
+              hours: "Varies by venue",
+              distance: "Kuta & Jimbaran ~25–35 min · Seminyak ~45–60 min · Ubud ~1 hr 15–30 min",
+              desc: "Traffic permitting. Great for boutique browsing (Seminyak), art markets (Ubud), or classic surf & mall shopping (Kuta).",
+              badge: "Day Trip",
+              copy: "Seminyak Square, Bali"
+            }
+          ]
+        },
+        {
+          id: "clubs",
+          title: "Beach Day Clubs",
+          subtitle: "Cliffside lagoons & sunset bonfires",
+          emoji: "🌅",
+          items: [
+            {
+              id: "ex_sundays",
+              name: "Sundays Beach Club (Uluwatu / Ungasan)",
+              hours: "Daily 7:30 AM – 10:00 PM",
+              distance: "~30–40 min drive from Nusa Dua",
+              phone: "+62 821 4405 7406",
+              badge: "Family Favourite",
+              desc: "Signature custom inclinator lift down to the cliffside beach, crystal-clear lagoon/beach swimming, daily sunset bonfires, live entertainment (5–8 PM), walk-in Beach Passes from 7:30 AM or VIP pre-booking, and Wednesday / Sunday ASADO BBQ from 6 PM.",
+              copy: "Sundays Beach Club, Ungasan, Uluwatu",
+              alternatives: [
+                { name: "Tropical Temptation", query: "Tropical Temptation Beach Club, Melasti Beach, Bali", note: "Melasti Beach (~25–30 min) · Lively infinity-pool day club vibe right on the sand." },
+                { name: "Palmilla Bali", query: "Palmilla Bali Beach Club, Melasti Beach, Bali", note: "Melasti Beach (~25–30 min) · Relaxed bohemian beachfront with pools & swings." },
+                { name: "Savaya Bali", query: "Savaya Bali, Uluwatu, Bali", note: "Uluwatu cliffs (~35–40 min) · Dramatic cliff-edge adults-leaning venue & DJ sets." }
+              ]
+            }
+          ]
+        }
+      ];
+
+      const WEATHER_FORECAST = [
+        { day: "Tue 29 Dec", hi: 30, lo: 25, icon: "⛈️", desc: "Thunderstorms / mostly cloudy (feels warm & humid)" },
+        { day: "Wed 30 Dec", hi: 28, lo: 26, icon: "🌦️", desc: "Passing showers / overcast" },
+        { day: "Thu 31 Dec", hi: 28, lo: 26, icon: "🌤️", desc: "Passing showers, breaks of sun late" },
+        { day: "Fri 1 Jan",  hi: 28, lo: 26, icon: "⛈️", desc: "Thunderstorms / overcast" },
+        { day: "Sat 2 Jan",  hi: 28, lo: 26, icon: "🌧️", desc: "Light rain / overcast" },
+        { day: "Sun 3 Jan",  hi: 28, lo: 26, icon: "🌦️", desc: "Passing showers / mostly cloudy" },
+        { day: "Mon 4 Jan",  hi: 29, lo: 26, icon: "⛈️", desc: "T-storms late / scattered clouds" },
+        { day: "Tue 5 Jan",  hi: 29, lo: 26, icon: "🌦️", desc: "Passing showers / morning clouds" }
+      ];
+
+      const BAHASA_PAIRS = [
+        { id: "tk", idText: "Terima Kasih",     enText: "Thank you" },
+        { id: "sp", idText: "Selamat Pagi",     enText: "Good morning" },
+        { id: "bh", idText: "Berapa Harganya?", enText: "How much is it?" },
+        { id: "pm", idText: "Permisi",          enText: "Excuse me" },
+        { id: "tl", idText: "Tolong",           enText: "Please / Help" },
+        { id: "es", idText: "Enak Sekali",      enText: "Very delicious" },
+        { id: "sj", idText: "Sampai Jumpa",     enText: "See you later" },
+        { id: "km", idText: "Kamar Mandi",      enText: "Bathroom" }
+      ];
+
+      /* ===================================================================
+         2. STORAGE LAYER (Preserves existing keys & data)
+      =================================================================== */
+      const DEFAULT_DINNER_AREA = "Paradisus by Meliá Bali";
+      const DEFAULT_DINNERS = {
+        "2026-12-29": { venue: "Tokimeku Japanese",  time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2026-12-30": { venue: "Samira Middle East", time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2026-12-31": { venue: "Tokimeku Japanese",  time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-01": { venue: "Peseta Spanish",     time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-02": { venue: "Arum Asian",         time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-03": { venue: "Malva Buffet",       time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-04": { venue: "Tokimeku Japanese",  time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-05": { venue: "Samira Middle East", time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-06": { venue: "Peseta Spanish",     time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-07": { venue: "Arum Asian",         time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-08": { venue: "Malva Buffet",       time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-09": { venue: "Tokimeku Japanese",  time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" },
+        "2027-01-10": { venue: "Peseta Spanish",     time: "20:00", area: DEFAULT_DINNER_AREA, status: "Confirmed", notes: "" }
+      };
+
+      function cloneDefaultDinners() {
+        const out = {};
+        Object.keys(DEFAULT_DINNERS).forEach(k => {
+          out[k] = Object.assign({}, DEFAULT_DINNERS[k]);
+        });
+        return out;
+      }
+
+      function backfillDinners(existing) {
+        const out = Object.assign({}, existing || {});
+        let changed = false;
+        Object.keys(DEFAULT_DINNERS).forEach(k => {
+          const cur = out[k];
+          if (!cur || (!String(cur.venue || "").trim() && !cur.cleared)) {
+            out[k] = Object.assign({}, DEFAULT_DINNERS[k]);
+            changed = true;
+          }
+        });
+        return { dinners: out, changed };
+      }
+
+      const DEFAULT_WHATSAPP_GROUP_URL = "https://chat.whatsapp.com/FsWcntVmQkCGSUM6GZO49j?s=cl&p=a&iam=2";
+
+      const defaultState = () => ({
+        activeTab: "home",
+        preflightChecked: {},
+        resortNotes: "",
+        whatsappGroupUrl: DEFAULT_WHATSAPP_GROUP_URL,
+        dinners: cloneDefaultDinners(),
+        exploreFavs: {},
+        exploreFilter: "all",
+        exploreNotes: "",
+        // Games
+        surferBest: 0,
+        memoryBest: null,
+        catcherBest: 0
+      });
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return defaultState();
+          const parsed = JSON.parse(raw);
+          const merged = Object.assign(defaultState(), parsed);
+          merged.exploreFavs = parsed.exploreFavs || {};
+          let changed = false;
+          const bf = backfillDinners(parsed.dinners);
+          merged.dinners = bf.dinners;
+          if (bf.changed) changed = true;
+          if (!String(parsed.whatsappGroupUrl || "").trim()) {
+            merged.whatsappGroupUrl = DEFAULT_WHATSAPP_GROUP_URL;
+            changed = true;
+          }
+          if (changed) {
+            try { localStorage.setItem(STORAGE_KEY, JSON.stringify(merged)); } catch {}
+          }
+          return merged;
+        } catch {
+          return defaultState();
+        }
+      }
+
+      const state = loadState();
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch {
+          // Storage disabled or full — app continues smoothly in memory
+        }
+      }
+
+      /* ===================================================================
+         3. UI HELPERS
+      =================================================================== */
+      const esc = (str) => String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        el.textContent = msg;
+        el.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+      }
+
+      function copyText(text, label = "Copied") {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text)
+            .then(() => showToast(`${label}: ${text.length > 26 ? text.slice(0, 26) + "…" : text}`))
+            .catch(() => fallbackCopy(text, label));
+        } else {
+          fallbackCopy(text, label);
+        }
+      }
+
+      function fallbackCopy(text, label) {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          showToast(`${label}!`);
+        } catch {
+          showToast("Copy unavailable — please select text manually");
+        }
+      }
+
+
+      /* Direct Native App Links (real <a href> — preserves Chrome user gesture) */
+      const RIDE_APPS = {
+        gojek: {
+          name: "Gojek",
+          androidPackage: "com.gojek.app",
+          playStoreUrl: "https://play.google.com/store/apps/details?id=com.gojek.app",
+          iosAppStoreUrl: "https://apps.apple.com/au/app/gojek/id944875099",
+          webUrl: "https://www.gojek.com/en-id/gocar"
+        },
+        bluebird: {
+          name: "MyBluebird",
+          androidPackage: "com.seatech.bluebird",
+          playStoreUrl: "https://play.google.com/store/apps/details?id=com.seatech.bluebird",
+          iosAppStoreUrl: "https://apps.apple.com/au/app/mybluebird-taxi-car-rental/id476533261",
+          webUrl: "https://www.bluebirdgroup.com/mybluebird"
+        }
+      };
+
+      function getRidePlatform() {
+        const ua = navigator.userAgent || "";
+        if (/android/i.test(ua)) return "android";
+        if (/iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) return "ios";
+        return "desktop";
+      }
+
+      function getRideAppHref(appKey) {
+        const cfg = RIDE_APPS[appKey];
+        if (!cfg) return "#";
+        const platform = getRidePlatform();
+        if (platform === "android") {
+          return (
+            `intent://#Intent;action=android.intent.action.MAIN;` +
+            `category=android.intent.category.LAUNCHER;` +
+            `package=${cfg.androidPackage};` +
+            `S.browser_fallback_url=${encodeURIComponent(cfg.playStoreUrl)};end`
+          );
+        }
+        if (platform === "ios") return cfg.iosAppStoreUrl;
+        return cfg.webUrl;
+      }
+
+      function applyRideAppLinks(root = document) {
+        const platform = getRidePlatform();
+        root.querySelectorAll("[data-ride-app]").forEach(el => {
+          const appKey = el.getAttribute("data-ride-app");
+          el.setAttribute("href", getRideAppHref(appKey));
+          if (platform === "android") {
+            el.removeAttribute("target");
+            el.removeAttribute("rel");
+          } else {
+            el.setAttribute("target", "_blank");
+            el.setAttribute("rel", "noopener noreferrer");
+          }
+        });
+      }
+
+      let modalCallback = null;
+      const modalBackdrop = document.getElementById("confirmModal");
+      function openConfirm(title, message, onConfirm) {
+        document.getElementById("modalTitle").textContent = title;
+        document.getElementById("modalMessage").textContent = message;
+        modalCallback = onConfirm;
+        modalBackdrop.classList.add("open");
+      }
+      function closeConfirm() {
+        modalBackdrop.classList.remove("open");
+        modalCallback = null;
+      }
+      document.getElementById("modalCancel").addEventListener("click", closeConfirm);
+      document.getElementById("modalConfirm").addEventListener("click", () => {
+        const cb = modalCallback;
+        closeConfirm();
+        if (cb) cb();
+      });
+      modalBackdrop.addEventListener("click", (e) => {
+        if (e.target === modalBackdrop) closeConfirm();
+      });
+
+      document.addEventListener("click", (e) => {
+        const copyBtn = e.target.closest("[data-copy]");
+        if (copyBtn) {
+          copyText(copyBtn.getAttribute("data-copy"), "Copied");
+        }
+        const rideBtn = e.target.closest("[data-ride-app]");
+        if (rideBtn) {
+          const appKey = rideBtn.getAttribute("data-ride-app");
+          const cfg = RIDE_APPS[appKey];
+          const dest = rideBtn.getAttribute("data-dest") || "";
+          if (dest && cfg) {
+            const msg = `Address copied — paste in ${cfg.name}!`;
+            if (navigator.clipboard && window.isSecureContext) {
+              navigator.clipboard.writeText(dest).catch(() => fallbackCopy(dest, msg));
+            } else {
+              fallbackCopy(dest, msg);
+            }
+            showToast(msg);
+          }
+          // Intentionally NO e.preventDefault() and NO setTimeout so native <a href> preserves user gesture!
+        }
+      });
+
+      /* ===================================================================
+         4. NAVIGATION
+      =================================================================== */
+      function buildNav() {
+        const desk = document.getElementById("desktopNav");
+        const mob = document.getElementById("mobileNav");
+        desk.innerHTML = TABS.map(t =>
+          `<button class="desktop-tab" type="button" data-tab="${t.id}">${t.icon}<span>${t.label}</span></button>`
+        ).join("");
+        mob.innerHTML = TABS.map(t =>
+          `<button class="mobile-tab" type="button" data-tab="${t.id}">${t.icon}<span>${t.label}</span></button>`
+        ).join("");
+
+        document.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-tab]");
+          if (btn) switchTab(btn.getAttribute("data-tab"));
+        });
+      }
+
+      function switchTab(tabId) {
+        if (!TABS.some(t => t.id === tabId)) tabId = "home";
+        state.activeTab = tabId;
+        saveState();
+
+        document.querySelectorAll(".tab-panel").forEach(p => {
+          p.classList.toggle("active", p.id === `tab-${tabId}`);
+        });
+        document.querySelectorAll("[data-tab]").forEach(b => {
+          b.classList.toggle("active", b.getAttribute("data-tab") === tabId);
+        });
+
+        if (tabId === "games") {
+          resizeSurferCanvas();
+          resizeCatcherCanvas();
+        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      /* ===================================================================
+         5. HOME TAB — LIVE COUNTDOWN
+      =================================================================== */
+      let countdownTimer = null;
+
+      function updateCountdown() {
+        const now = Date.now();
+        const start = Date.parse(TRIP_CONFIG.tripStartISO);
+        const ret = Date.parse(TRIP_CONFIG.returnDayStartISO);
+        const end = Date.parse(TRIP_CONFIG.tripEndISO);
+
+        const eyebrow = document.getElementById("cdEyebrow");
+        const heading = document.getElementById("cdHeading");
+        const sub = document.getElementById("cdSub");
+        const dEl = document.getElementById("cdDays");
+        const hEl = document.getElementById("cdHours");
+        const mEl = document.getElementById("cdMins");
+        const sEl = document.getElementById("cdSecs");
+
+        let targetMs = start;
+        if (now < start) {
+          eyebrow.textContent = "Countdown to Bali";
+          heading.textContent = "Bali Mayhem";
+          sub.textContent = "Tue 29 Dec 2026, 11:10 AM AEDT · Paradisus by Meliá Bali";
+          targetMs = start;
+        } else if (now >= start && now < ret) {
+          const dayNum = Math.min(
+            TRIP_CONFIG.totalDaysInclusive,
+            Math.max(1, Math.floor((now - start) / 86400000) + 1)
+          );
+          eyebrow.textContent = `Trip Underway · Day ${dayNum} of ${TRIP_CONFIG.totalDaysInclusive}`;
+          heading.textContent = "It's Bali Time! 🌴";
+          sub.textContent = "Paradisus by Meliá Bali · Countdown until Mon 11 Jan 2027";
+          targetMs = ret;
+        } else if (now >= ret && now < end) {
+          eyebrow.textContent = "Final Day";
+          heading.textContent = "Check-Out Day";
+          sub.textContent = "Paradisus by Meliá Bali · Mon 11 Jan 2027";
+          dEl.textContent = "00"; hEl.textContent = "00"; mEl.textContent = "00"; sEl.textContent = "00";
+          return;
+        } else {
+          eyebrow.textContent = "Trip Complete";
+          heading.textContent = "Welcome Home from Bali!";
+          sub.textContent = "Paradisus by Meliá Bali · 29 Dec 2026 – 11 Jan 2027";
+          const daysSince = Math.max(0, Math.floor((now - end) / 86400000));
+          dEl.textContent = String(daysSince);
+          hEl.textContent = "13";
+          mEl.textContent = "14";
+          sEl.textContent = "✓";
+          document.querySelectorAll("#cdGrid .cd-label").forEach((lbl, i) => {
+            lbl.textContent = ["Days Ago", "Nights", "Days", "Done"][i];
+          });
+          return;
+        }
+
+        const diff = Math.max(0, targetMs - now);
+        const days = Math.floor(diff / 86400000);
+        const hours = Math.floor((diff % 86400000) / 3600000);
+        const mins = Math.floor((diff % 3600000) / 60000);
+        const secs = Math.floor((diff % 60000) / 1000);
+
+        dEl.textContent = String(days);
+        hEl.textContent = String(hours).padStart(2, "0");
+        mEl.textContent = String(mins).padStart(2, "0");
+        sEl.textContent = String(secs).padStart(2, "0");
+      }
+
+      /* ===================================================================
+         5B. WHATSAPP GROUP QUICK-CONNECT
+      =================================================================== */
+      function sanitizeWhatsAppUrl(raw) {
+        const val = String(raw || "").trim();
+        if (!val) return "";
+        try {
+          const u = new URL(val);
+          if (u.protocol === "https:" && (u.hostname === "chat.whatsapp.com" || u.hostname === "wa.me" || u.hostname === "api.whatsapp.com")) {
+            return u.href;
+          }
+        } catch {
+          return "";
+        }
+        return "";
+      }
+
+      function renderWhatsAppCard(forceEdit = false) {
+        const saved = sanitizeWhatsAppUrl(state.whatsappGroupUrl);
+        const badge = document.getElementById("waStatusBadge");
+        const connected = document.getElementById("waConnectedView");
+        const details = document.getElementById("waEditDetails");
+        const link = document.getElementById("waOpenLink");
+        const input = document.getElementById("waUrlInput");
+
+        input.value = saved || "";
+        if (saved) {
+          badge.textContent = "Linked";
+          badge.className = "badge badge-sage";
+          link.href = saved;
+          connected.style.display = "block";
+          if (details) details.open = !!forceEdit;
+        } else {
+          badge.textContent = "Not Linked";
+          badge.className = "badge badge-sand";
+          connected.style.display = "none";
+          if (details) details.open = true;
+        }
+      }
+
+      document.getElementById("waSaveForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const raw = document.getElementById("waUrlInput").value.trim();
+        const clean = sanitizeWhatsAppUrl(raw);
+        if (!clean) {
+          showToast("Please paste a valid https://chat.whatsapp.com/... link");
+          return;
+        }
+        state.whatsappGroupUrl = clean;
+        saveState();
+        renderWhatsAppCard(false);
+        showToast("Group WhatsApp link saved!");
+      });
+
+      const waResetBtn = document.getElementById("waResetBtn");
+      if (waResetBtn) {
+        waResetBtn.addEventListener("click", () => {
+          state.whatsappGroupUrl = DEFAULT_WHATSAPP_GROUP_URL;
+          saveState();
+          renderWhatsAppCard(false);
+          showToast("Default Group WhatsApp link restored");
+        });
+      }
+      document.getElementById("waClearBtn").addEventListener("click", () => {
+        openConfirm("Remove Group Link?", "Clear the saved Group WhatsApp invite link from this device?", () => {
+          state.whatsappGroupUrl = "";
+          saveState();
+          renderWhatsAppCard(true);
+          showToast("Group link cleared");
+        });
+      });
+
+      /* ===================================================================
+         6. RESORT TAB — NOTES
+      =================================================================== */
+      const notesEl = document.getElementById("resortNotes");
+      const notesStatus = document.getElementById("notesStatus");
+      notesEl.value = state.resortNotes || "";
+      let notesTimer = null;
+      notesEl.addEventListener("input", () => {
+        state.resortNotes = notesEl.value;
+        notesStatus.textContent = "Saving…";
+        clearTimeout(notesTimer);
+        notesTimer = setTimeout(() => {
+          saveState();
+          const t = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+          notesStatus.textContent = `Saved offline · ${t}`;
+        }, 250);
+      });
+
+      /* ===================================================================
+         7. EXPLORE TAB — SAVED FAVORITES & NOTES
+      =================================================================== */
+      function renderExplore() {
+        const savedCount = Object.values(state.exploreFavs).filter(Boolean).length;
+        document.getElementById("exploreSavedBadge").textContent = `${savedCount} Saved`;
+
+        document.querySelectorAll("#exploreFilters .filter-pill").forEach(btn => {
+          btn.classList.toggle("active", btn.getAttribute("data-efilter") === state.exploreFilter);
+        });
+
+        const container = document.getElementById("exploreContainer");
+        let anyVisible = false;
+
+        const html = EXPLORE_SECTIONS.map(sec => {
+          const items = sec.items.filter(it =>
+            state.exploreFilter === "saved" ? !!state.exploreFavs[it.id] : true
+          );
+          if (items.length === 0) return "";
+          anyVisible = true;
+
+          return `
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h3 class="card-title"><span>${sec.emoji}</span><span>${esc(sec.title)}</span></h3>
+                  <p class="card-subtitle">${esc(sec.subtitle)}</p>
+                </div>
+              </div>
+              <div class="explore-list">
+                ${items.map(it => {
+                  const isFav = !!state.exploreFavs[it.id];
+                  const mapsQuery = it.copy || `${it.name} Bali`;
+                  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapsQuery)}`;
+                  const altsHtml = it.alternatives ? `
+                    <div style="margin-top:4px;">
+                      <div class="info-label" style="margin-top:6px;">Nearby South Bali Alternatives</div>
+                      <div class="alt-club-grid">
+                        ${it.alternatives.map(a => {
+                          const aQuery = a.query || `${a.name} Bali`;
+                          const aMapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(aQuery)}`;
+                          return `
+                          <div class="alt-club-card">
+                            <strong>${esc(a.name)}</strong>
+                            <div>${esc(a.note)}</div>
+                            <div class="alt-club-actions">
+                              <a class="btn btn-sm btn-primary" href="${aMapsUrl}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                              <a class="btn btn-sm btn-outline" href="https://www.bluebirdgroup.com/mybluebird" target="_blank" rel="noopener noreferrer" data-ride-app="bluebird" data-dest="${esc(aQuery)}">Bluebird</a>
+                              <a class="btn btn-sm btn-clay" href="https://www.gojek.com/en-id/gocar" target="_blank" rel="noopener noreferrer" data-ride-app="gojek" data-dest="${esc(aQuery)}">Gojek</a>
+                            </div>
+                          </div>`;
+                        }).join("")}
+                      </div>
+                    </div>` : "";
+                  return `
+                    <div class="explore-item ${isFav ? "saved" : ""}">
+                      <div class="explore-top">
+                        <div style="min-width:0;flex:1;">
+                          <div class="explore-name">${esc(it.name)}</div>
+                          <div class="explore-meta">
+                            <span>🕒 ${esc(it.hours)}</span>
+                            <span>📍 ${esc(it.distance)}</span>
+                          </div>
+                        </div>
+                        <button class="fav-btn ${isFav ? "active" : ""}" type="button" data-fav="${esc(it.id)}">
+                          ${isFav ? "★ Saved" : "☆ Save"}
+                        </button>
+                      </div>
+                      <p class="explore-desc">${esc(it.desc)}</p>
+                      <div class="explore-actions">
+                        <a class="btn btn-sm btn-primary" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                        <a class="btn btn-sm btn-outline" href="https://www.bluebirdgroup.com/mybluebird" target="_blank" rel="noopener noreferrer" data-ride-app="bluebird" data-dest="${esc(mapsQuery)}">Bluebird</a>
+                        <a class="btn btn-sm btn-clay" href="https://www.gojek.com/en-id/gocar" target="_blank" rel="noopener noreferrer" data-ride-app="gojek" data-dest="${esc(mapsQuery)}">Gojek</a>
+                        ${it.copy ? `<button class="btn btn-sm btn-outline" type="button" data-copy="${esc(it.copy)}">Copy Address</button>` : ""}
+                        ${it.phone ? `<button class="btn btn-sm btn-outline" type="button" data-copy="${esc(it.phone)}">Copy ${esc(it.phone)}</button>` : ""}
+                        ${it.badge ? `<span class="badge badge-ochre">${esc(it.badge)}</span>` : ""}
+                      </div>
+                      ${altsHtml}
+                    </div>`;
+                }).join("")}
+              </div>
+            </div>`;
+        }).join("");
+
+        container.innerHTML = anyVisible
+          ? html
+          : `<div class="empty-state" style="margin-bottom:16px;">No saved favorites yet. Tap <strong>☆ Save</strong> on any spot to pin it here.</div>`;
+        applyRideAppLinks(container);
+      }
+
+      document.getElementById("exploreContainer").addEventListener("click", (e) => {
+        const favBtn = e.target.closest("[data-fav]");
+        if (!favBtn) return;
+        const id = favBtn.getAttribute("data-fav");
+        state.exploreFavs[id] = !state.exploreFavs[id];
+        saveState();
+        renderExplore();
+        applyRideAppLinks(document);
+        renderDinners();
+        showToast(state.exploreFavs[id] ? "Saved to Favorites" : "Removed from Favorites");
+      });
+
+      document.getElementById("exploreFilters").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-efilter]");
+        if (!btn) return;
+        state.exploreFilter = btn.getAttribute("data-efilter");
+        saveState();
+        renderExplore();
+      });
+
+      const exploreNotesEl = document.getElementById("exploreNotes");
+      const exploreNotesStatus = document.getElementById("exploreNotesStatus");
+      exploreNotesEl.value = state.exploreNotes || "";
+      let exNotesTimer = null;
+      exploreNotesEl.addEventListener("input", () => {
+        state.exploreNotes = exploreNotesEl.value;
+        exploreNotesStatus.textContent = "Saving…";
+        clearTimeout(exNotesTimer);
+        exNotesTimer = setTimeout(() => {
+          saveState();
+          const t = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+          exploreNotesStatus.textContent = `Saved offline · ${t}`;
+        }, 250);
+      });
+
+      /* ===================================================================
+         7B. DINNERS TAB — 13-NIGHT RESERVATIONS PLANNER
+      =================================================================== */
+      const DINNER_NIGHTS = [
+        { key: "2026-12-29", night: 1,  label: "Tue 29 Dec 2026", note: "Arrival Night" },
+        { key: "2026-12-30", night: 2,  label: "Wed 30 Dec 2026", note: "" },
+        { key: "2026-12-31", night: 3,  label: "Thu 31 Dec 2026", note: "New Year's Eve" },
+        { key: "2027-01-01", night: 4,  label: "Fri 1 Jan 2027",  note: "New Year's Day" },
+        { key: "2027-01-02", night: 5,  label: "Sat 2 Jan 2027",  note: "" },
+        { key: "2027-01-03", night: 6,  label: "Sun 3 Jan 2027",  note: "" },
+        { key: "2027-01-04", night: 7,  label: "Mon 4 Jan 2027",  note: "" },
+        { key: "2027-01-05", night: 8,  label: "Tue 5 Jan 2027",  note: "" },
+        { key: "2027-01-06", night: 9,  label: "Wed 6 Jan 2027",  note: "" },
+        { key: "2027-01-07", night: 10, label: "Thu 7 Jan 2027",  note: "" },
+        { key: "2027-01-08", night: 11, label: "Fri 8 Jan 2027",  note: "" },
+        { key: "2027-01-09", night: 12, label: "Sat 9 Jan 2027",  note: "" },
+        { key: "2027-01-10", night: 13, label: "Sun 10 Jan 2027", note: "Final Night (fly home Mon 11 Jan)" }
+      ];
+
+      const DINNER_STATUS_CLASS = {
+        Confirmed: "badge-sage",
+        Booked:    "badge-teal",
+        Planned:   "badge-ochre",
+        TBC:       "badge-sand"
+      };
+
+      let editingDinnerKey = null;
+
+      function getDinnerEntry(key) {
+        const d = state.dinners[key] || {};
+        return {
+          venue:  d.venue || "",
+          time:   d.time || "",
+          area:   d.area || "",
+          notes:  d.notes || "",
+          status: d.status || "TBC"
+        };
+      }
+
+      function getTodayDateKeyBali() {
+        try {
+          // Format YYYY-MM-DD in Asia/Makassar (WITA)
+          const fmt = new Intl.DateTimeFormat("en-CA", {
+            timeZone: "Asia/Makassar",
+            year: "numeric", month: "2-digit", day: "2-digit"
+          });
+          return fmt.format(new Date());
+        } catch {
+          return new Date().toISOString().slice(0, 10);
+        }
+      }
+
+      function formatDinnerShareText(nightObj, entry) {
+        const parts = [`Bali Mayhem Dinner — ${nightObj.label} (Night ${nightObj.night})`];
+        if (entry.venue) parts.push(`Venue: ${entry.venue}`);
+        else parts.push("Venue: TBC");
+        if (entry.time) parts.push(`Time: ${entry.time}`);
+        if (entry.area) parts.push(`Area: ${entry.area}`);
+        parts.push(`Status: ${entry.status}`);
+        if (entry.notes) parts.push(`Notes: ${entry.notes}`);
+        return parts.join("\n");
+      }
+
+      function formatAllDinnersShareText() {
+        const lines = ["Bali Mayhem — Dinner Plan (29 Dec – 10 Jan)", ""];
+        DINNER_NIGHTS.forEach(n => {
+          const e = getDinnerEntry(n.key);
+          const v = e.venue ? e.venue : "TBC";
+          const t = e.time ? ` @ ${e.time}` : "";
+          const a = e.area ? ` (${e.area})` : "";
+          const st = e.status !== "TBC" ? ` [${e.status}]` : "";
+          lines.push(`• ${n.label}: ${v}${t}${a}${st}`);
+        });
+        lines.push("", "Note: Please arrive on time — reserved tables are only held for up to 15 minutes after the scheduled reservation time.");
+        return lines.join("\n");
+      }
+
+      function renderDinners() {
+        const todayKey = getTodayDateKeyBali();
+        const isTonightInTrip = DINNER_NIGHTS.some(n => n.key === todayKey);
+
+        // Pick spotlight night: tonight if in trip, otherwise first upcoming night with a venue, else Night 1
+        let spotlightNight = isTonightInTrip
+          ? DINNER_NIGHTS.find(n => n.key === todayKey)
+          : (DINNER_NIGHTS.find(n => getDinnerEntry(n.key).venue.trim()) || DINNER_NIGHTS[0]);
+        const spEntry = getDinnerEntry(spotlightNight.key);
+        const spLabel = isTonightInTrip ? "Tonight's Dinner" : (spEntry.venue ? "Next Upcoming Dinner" : "First Night · Night 1");
+
+        const spEl = document.getElementById("dinnerSpotlight");
+        spEl.innerHTML = `
+          <div class="dinner-spotlight-inner">
+            <span class="badge" style="background:rgba(252,249,244,0.18);color:#FAF6F0;">${esc(spLabel)} · ${esc(spotlightNight.label)}</span>
+            <h2 class="dinner-spotlight-title">${esc(spEntry.venue || "Not decided yet — pick a spot!")}</h2>
+            <div class="dinner-spotlight-meta">
+              <span>Status: <strong>${esc(spEntry.status)}</strong></span>
+              ${spEntry.time ? `<span>🕒 ${esc(spEntry.time)}</span>` : ""}
+              ${spEntry.area ? `<span>📍 ${esc(spEntry.area)}</span>` : ""}
+            </div>
+            ${spEntry.notes ? `<div style="margin-top:8px;font-size:0.82rem;color:rgba(250,246,240,0.88);">${esc(spEntry.notes)}</div>` : ""}
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+              <button class="btn btn-sm btn-clay" type="button" data-dedit="${spotlightNight.key}">${spEntry.venue ? "Edit Dinner" : "Plan Dinner"}</button>
+              <a class="btn btn-sm btn-sage" href="https://wa.me/?text=${encodeURIComponent(formatDinnerShareText(spotlightNight, spEntry))}" target="_blank" rel="noopener noreferrer">Share to WhatsApp</a>
+            </div>
+          </div>`;
+
+        // Update counts & Share All link
+        const plannedCount = DINNER_NIGHTS.filter(n => getDinnerEntry(n.key).venue.trim()).length;
+        const confirmedCount = DINNER_NIGHTS.filter(n => {
+          const e = getDinnerEntry(n.key);
+          return e.status === "Confirmed" && e.venue.trim();
+        }).length;
+        document.getElementById("dinnersBookedBadge").textContent =
+          confirmedCount > 0 ? `${confirmedCount} / 13 Confirmed` : `${plannedCount} / 13 Planned`;
+        document.getElementById("dinnersShareAllWa").href =
+          `https://wa.me/?text=${encodeURIComponent(formatAllDinnersShareText())}`;
+
+        // Render all 13 nights
+        document.getElementById("dinnersList").innerHTML = DINNER_NIGHTS.map(n => {
+          const e = getDinnerEntry(n.key);
+          const isEditing = editingDinnerKey === n.key;
+          const isTonight = n.key === todayKey;
+          const badgeCls = DINNER_STATUS_CLASS[e.status] || "badge-sand";
+          const hasVenue = !!e.venue.trim() || !!e.area.trim();
+          const query = [e.venue.trim(), e.area.trim() || "Nusa Dua Bali"].filter(Boolean).join(", ");
+          const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+          const waNightUrl = `https://wa.me/?text=${encodeURIComponent(formatDinnerShareText(n, e))}`;
+
+          return `
+            <div class="dinner-card ${isTonight ? "is-tonight" : ""}" id="dinner-${n.key}">
+              <div class="dinner-card-head">
+                <div>
+                  <h4 class="dinner-date">${esc(n.label)}${isTonight ? " · Tonight" : ""}</h4>
+                  <div class="dinner-night-tag">Night ${n.night} of 13${n.note ? " · " + esc(n.note) : ""}</div>
+                </div>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span class="badge ${badgeCls}">${esc(e.status)}</span>
+                  <button class="btn btn-sm btn-outline" type="button" data-dedit="${n.key}">${isEditing ? "Close" : "Edit"}</button>
+                </div>
+              </div>
+
+              ${!isEditing ? `
+                <div class="dinner-summary">
+                  <div class="dinner-venue">${esc(e.venue || "No venue planned yet")}</div>
+                  ${(e.time || e.area) ? `
+                    <div class="dinner-meta-row">
+                      ${e.time ? `<span>🕒 ${esc(e.time)}</span>` : ""}
+                      ${e.area ? `<span>📍 ${esc(e.area)}</span>` : ""}
+                    </div>` : ""}
+                  ${e.notes ? `<div class="dinner-notes">${esc(e.notes)}</div>` : ""}
+                </div>
+                <div class="dinner-actions">
+                  ${hasVenue ? `
+                    <a class="btn btn-sm btn-primary" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                    <a class="btn btn-sm btn-outline" href="https://www.bluebirdgroup.com/mybluebird" target="_blank" rel="noopener noreferrer" data-ride-app="bluebird" data-dest="${esc(query)}">Bluebird</a>
+                    <a class="btn btn-sm btn-clay" href="https://www.gojek.com/en-id/gocar" target="_blank" rel="noopener noreferrer" data-ride-app="gojek" data-dest="${esc(query)}">Gojek</a>
+                  ` : ""}
+                  <a class="btn btn-sm btn-sage" href="${waNightUrl}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                </div>
+              ` : `
+                <form class="dinner-edit-form" data-dform="${n.key}">
+                  <div>
+                    <label class="dinner-field-label" for="dv_${n.key}">Restaurant / Venue</label>
+                    <input class="dinner-input" id="dv_${n.key}" name="venue" type="text" value="${esc(e.venue)}" placeholder="e.g. Tokimeku Japanese, Samira Middle East..." />
+                  </div>
+                  <div>
+                    <label class="dinner-field-label" for="dt_${n.key}">Time</label>
+                    <input class="dinner-input" id="dt_${n.key}" name="time" type="time" value="${esc(e.time)}" />
+                  </div>
+                  <div>
+                    <label class="dinner-field-label" for="da_${n.key}">Area / Location</label>
+                    <input class="dinner-input" id="da_${n.key}" name="area" type="text" value="${esc(e.area)}" placeholder="e.g. Resort, Nusa Dua, Jimbaran, Uluwatu" />
+                  </div>
+                  <div>
+                    <label class="dinner-field-label" for="ds_${n.key}">Status</label>
+                    <select class="dinner-select" id="ds_${n.key}" name="status">
+                      ${["TBC", "Planned", "Booked", "Confirmed"].map(st =>
+                        `<option value="${st}" ${e.status === st ? "selected" : ""}>${st}</option>`
+                      ).join("")}
+                    </select>
+                  </div>
+                  <div class="span-2">
+                    <label class="dinner-field-label" for="dn_${n.key}">Party Size / Booking Ref / Notes</label>
+                    <input class="dinner-input" id="dn_${n.key}" name="notes" type="text" value="${esc(e.notes)}" placeholder="e.g. Table for 4, ref #1234, sunset table" />
+                  </div>
+                  <div class="span-2" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;">
+                    <button class="btn btn-sm btn-primary" type="submit">Save Dinner</button>
+                    <button class="btn btn-sm btn-outline" type="button" data-dcancel="${n.key}">Cancel</button>
+                    <button class="btn btn-sm btn-danger-outline" type="button" data-dclear="${n.key}">Clear Night</button>
+                  </div>
+                </form>
+              `}
+            </div>`;
+        }).join("");
+        applyRideAppLinks(document.getElementById("dinnersList"));
+      }
+
+      document.getElementById("tab-dinners").addEventListener("click", (e) => {
+        const editBtn = e.target.closest("[data-dedit]");
+        if (editBtn) {
+          const k = editBtn.getAttribute("data-dedit");
+          editingDinnerKey = editingDinnerKey === k ? null : k;
+          renderDinners();
+          if (editingDinnerKey) {
+            setTimeout(() => {
+              const card = document.getElementById(`dinner-${k}`);
+              if (card) card.scrollIntoView({ behavior: "smooth", block: "center" });
+            }, 40);
+          }
+          return;
+        }
+        const cancelBtn = e.target.closest("[data-dcancel]");
+        if (cancelBtn) {
+          editingDinnerKey = null;
+          renderDinners();
+          return;
+        }
+        const clearBtn = e.target.closest("[data-dclear]");
+        if (clearBtn) {
+          const k = clearBtn.getAttribute("data-dclear");
+          state.dinners[k] = { venue: "", time: "", area: "", status: "TBC", notes: "", cleared: true };
+          editingDinnerKey = null;
+          saveState();
+          renderDinners();
+          showToast("Dinner slot cleared");
+        }
+      });
+
+      document.getElementById("tab-dinners").addEventListener("submit", (e) => {
+        const form = e.target.closest("[data-dform]");
+        if (!form) return;
+        e.preventDefault();
+        const k = form.getAttribute("data-dform");
+        const fd = new FormData(form);
+        state.dinners[k] = {
+          venue:  String(fd.get("venue") || "").trim(),
+          time:   String(fd.get("time") || "").trim(),
+          area:   String(fd.get("area") || "").trim(),
+          status: String(fd.get("status") || "TBC"),
+          notes:  String(fd.get("notes") || "").trim()
+        };
+        editingDinnerKey = null;
+        saveState();
+        renderDinners();
+        showToast("Dinner saved offline!");
+      });
+
+      document.getElementById("dinnersCopyAllBtn").addEventListener("click", () => {
+        copyText(formatAllDinnersShareText(), "Dinner plan copied");
+      });
+
+      /* ===================================================================
+         8. WEATHER TAB
+      =================================================================== */
+      function renderWeather() {
+        const minT = 24, maxT = 31, span = maxT - minT;
+        document.getElementById("forecastList").innerHTML = WEATHER_FORECAST.map(f => {
+          const leftPct = Math.round(((f.lo - minT) / span) * 100);
+          const widthPct = Math.max(12, Math.round(((f.hi - f.lo) / span) * 100));
+          return `
+            <div class="forecast-row">
+              <div class="fc-day">${esc(f.day)}</div>
+              <div class="fc-icon" aria-hidden="true">${f.icon}</div>
+              <div class="fc-desc">${esc(f.desc)}</div>
+              <div class="fc-temp-wrap">
+                <div class="fc-temps">${f.hi}°<span class="lo">${f.lo}°</span></div>
+                <div class="temp-bar-track" aria-hidden="true">
+                  <div class="temp-bar-fill" style="left:${leftPct}%;width:${widthPct}%"></div>
+                </div>
+              </div>
+            </div>`;
+        }).join("");
+      }
+
+      /* ===================================================================
+         10. GAMES TAB — SWITCHER
+      =================================================================== */
+      document.querySelectorAll(".game-tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const g = btn.getAttribute("data-game");
+          document.querySelectorAll(".game-tab-btn").forEach(b => b.classList.toggle("active", b === btn));
+          document.querySelectorAll(".game-panel").forEach(p => p.classList.toggle("active", p.id === `game-${g}`));
+          if (g === "surfer") resizeSurferCanvas();
+          if (g === "catcher") resizeCatcherCanvas();
+        });
+      });
+
+      /* -------------------------------------------------------------------
+         GAME 1: Bali Wave Surfer (3-Lane Ocean Runner)
+      ------------------------------------------------------------------- */
+      const surferCanvas = document.getElementById("surferCanvas");
+      const sctx = surferCanvas.getContext("2d");
+
+      const SURF_GOOD = [
+        { emoji: "🌸", pts: 10, w: 4 },
+        { emoji: "⭐", pts: 15, w: 3 },
+        { emoji: "🐚", pts: 25, w: 1.6 }
+      ];
+      const SURF_BAD = [
+        { emoji: "🦀" },
+        { emoji: "🥥" },
+        { emoji: "🛟" },
+        { emoji: "⛈️" }
+      ];
+
+      const surfer = {
+        w: 560, h: 360,
+        running: false, paused: false,
+        lane: 1, targetX: 280, visualX: 280,
+        score: 0, hearts: 3, combo: 1,
+        waveOffset: 0, speed: 175,
+        spawnTimer: 0.4, entities: [], popups: [],
+        rafId: null, lastTs: 0, invuln: 0
+      };
+
+      function getLaneX(lane) {
+        const pad = Math.min(72, surfer.w * 0.14);
+        const usable = surfer.w - pad * 2;
+        return pad + (usable / 2) * lane;
+      }
+
+      function resizeSurferCanvas() {
+        const shell = surferCanvas.parentElement;
+        if (!shell) return;
+        const rect = shell.getBoundingClientRect();
+        const width = Math.max(260, Math.round(rect.width || 560));
+        const height = 360;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        surferCanvas.width = width * dpr;
+        surferCanvas.height = height * dpr;
+        surferCanvas.style.height = height + "px";
+        sctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        surfer.w = width;
+        surfer.h = height;
+        surfer.targetX = getLaneX(surfer.lane);
+        if (!surfer.running) surfer.visualX = surfer.targetX;
+        drawSurfer();
+      }
+
+      function updateSurferHud() {
+        document.getElementById("surferScore").textContent = `Score: ${surfer.score}`;
+        document.getElementById("surferHearts").textContent =
+          surfer.hearts > 0 ? "❤️".repeat(surfer.hearts) : "🤍";
+        document.getElementById("surferCombo").textContent = `x${surfer.combo}`;
+        document.getElementById("surferBest").textContent = `High Score: ${state.surferBest}`;
+      }
+
+      function pickGoodSurf() {
+        const total = SURF_GOOD.reduce((a, b) => a + b.w, 0);
+        let r = Math.random() * total;
+        for (const it of SURF_GOOD) {
+          r -= it.w;
+          if (r <= 0) return it;
+        }
+        return SURF_GOOD[0];
+      }
+
+      function moveSurferLane(delta) {
+        if (!surfer.running || surfer.paused) return;
+        surfer.lane = Math.max(0, Math.min(2, surfer.lane + delta));
+        surfer.targetX = getLaneX(surfer.lane);
+      }
+
+      function startSurfer() {
+        cancelAnimationFrame(surfer.rafId);
+        surfer.running = true;
+        surfer.paused = false;
+        surfer.lane = 1;
+        surfer.targetX = getLaneX(1);
+        surfer.visualX = surfer.targetX;
+        surfer.score = 0;
+        surfer.hearts = 3;
+        surfer.combo = 1;
+        surfer.speed = 175;
+        surfer.spawnTimer = 0.25;
+        surfer.entities = [];
+        surfer.popups = [];
+        surfer.invuln = 0;
+        surfer.lastTs = performance.now();
+
+        document.getElementById("surferOverlay").classList.add("hidden");
+        document.getElementById("surferPauseBtn").disabled = false;
+        document.getElementById("surferPauseBtn").textContent = "Pause";
+        document.getElementById("surferStartBtn").textContent = "Restart";
+        updateSurferHud();
+        surfer.rafId = requestAnimationFrame(loopSurfer);
+      }
+
+      function finishSurfer() {
+        surfer.running = false;
+        surfer.paused = false;
+        cancelAnimationFrame(surfer.rafId);
+        document.getElementById("surferPauseBtn").disabled = true;
+
+        let isNew = false;
+        if (surfer.score > state.surferBest) {
+          state.surferBest = surfer.score;
+          saveState();
+          isNew = true;
+          showToast("New Wave Surfer high score!");
+        }
+        updateSurferHud();
+
+        document.getElementById("surferOverlayTitle").textContent =
+          isNew ? `New Best: ${surfer.score}!` : `Wipeout! Score: ${surfer.score}`;
+        document.getElementById("surferOverlayDesc").textContent =
+          `High score: ${state.surferBest}. Ready to paddle back out?`;
+        document.getElementById("surferOverlayStartBtn").textContent = "Surf Again";
+        document.getElementById("surferOverlay").classList.remove("hidden");
+      }
+
+      function togglePauseSurfer() {
+        if (!surfer.running) return;
+        surfer.paused = !surfer.paused;
+        document.getElementById("surferPauseBtn").textContent = surfer.paused ? "Resume" : "Pause";
+        if (!surfer.paused) {
+          surfer.lastTs = performance.now();
+          surfer.rafId = requestAnimationFrame(loopSurfer);
+        }
+      }
+
+      function loopSurfer(ts) {
+        if (!surfer.running || surfer.paused) return;
+        const dt = Math.min(0.05, (ts - surfer.lastTs) / 1000);
+        surfer.lastTs = ts;
+
+        // Smooth glide toward target lane
+        surfer.targetX = getLaneX(surfer.lane);
+        surfer.visualX += (surfer.targetX - surfer.visualX) * Math.min(1, dt * 15);
+        surfer.waveOffset = (surfer.waveOffset + surfer.speed * dt * 0.7) % 48;
+        surfer.speed = Math.min(340, surfer.speed + dt * 4.2);
+        if (surfer.invuln > 0) surfer.invuln = Math.max(0, surfer.invuln - dt);
+
+        // Spawn wave items
+        surfer.spawnTimer -= dt;
+        if (surfer.spawnTimer <= 0) {
+          const lane = Math.floor(Math.random() * 3);
+          const isBad = Math.random() < 0.43;
+          if (isBad) {
+            const b = SURF_BAD[Math.floor(Math.random() * SURF_BAD.length)];
+            surfer.entities.push({ lane, y: -26, bad: true, emoji: b.emoji, pts: 0 });
+          } else {
+            const g = pickGoodSurf();
+            surfer.entities.push({ lane, y: -26, bad: false, emoji: g.emoji, pts: g.pts });
+          }
+          // Occasional double-lane pattern once speed ramps up
+          if (surfer.speed > 215 && Math.random() < 0.35) {
+            const otherLane = (lane + 1 + Math.floor(Math.random() * 2)) % 3;
+            const g2 = pickGoodSurf();
+            surfer.entities.push({ lane: otherLane, y: -26, bad: false, emoji: g2.emoji, pts: g2.pts });
+          }
+          surfer.spawnTimer = Math.max(0.42, 0.88 - (surfer.speed - 175) * 0.0024);
+        }
+
+        const playerY = surfer.h - 68;
+        for (let i = surfer.entities.length - 1; i >= 0; i--) {
+          const e = surfer.entities[i];
+          e.y += surfer.speed * dt;
+          const ex = getLaneX(e.lane);
+
+          if (Math.abs(e.y - playerY) < 28 && Math.abs(ex - surfer.visualX) < 34) {
+            if (e.bad) {
+              if (surfer.invuln <= 0) {
+                surfer.hearts--;
+                surfer.combo = 1;
+                surfer.invuln = 0.85;
+                surfer.popups.push({ x: surfer.visualX, y: playerY - 26, text: "BONK!", color: "#F4E6DF", life: 0.85 });
+                updateSurferHud();
+                if (surfer.hearts <= 0) {
+                  surfer.entities.splice(i, 1);
+                  drawSurfer();
+                  finishSurfer();
+                  return;
+                }
+              }
+            } else {
+              const gain = e.pts * surfer.combo;
+              surfer.score += gain;
+              surfer.popups.push({
+                x: ex, y: playerY - 26,
+                text: surfer.combo > 1 ? `+${gain} x${surfer.combo}` : `+${gain}`,
+                color: "#FAF6F0", life: 0.8
+              });
+              surfer.combo = Math.min(4, surfer.combo + 1);
+              updateSurferHud();
+            }
+            surfer.entities.splice(i, 1);
+            continue;
+          }
+
+          if (e.y > surfer.h + 30) {
+            surfer.entities.splice(i, 1);
+          }
+        }
+
+        for (let i = surfer.popups.length - 1; i >= 0; i--) {
+          surfer.popups[i].y -= 44 * dt;
+          surfer.popups[i].life -= dt;
+          if (surfer.popups[i].life <= 0) surfer.popups.splice(i, 1);
+        }
+
+        drawSurfer();
+        surfer.rafId = requestAnimationFrame(loopSurfer);
+      }
+
+      function drawSurfer() {
+        const w = surfer.w, h = surfer.h;
+        sctx.clearRect(0, 0, w, h);
+
+        // Warm ocean teal gradient
+        const water = sctx.createLinearGradient(0, 0, 0, h);
+        water.addColorStop(0, "#3D1A0C");
+        water.addColorStop(0.52, "#9A3710");
+        water.addColorStop(1, "#C8501A");
+        sctx.fillStyle = water;
+        sctx.fillRect(0, 0, w, h);
+
+        // Sandy shoreline edges
+        sctx.fillStyle = "#E9DEC9";
+        sctx.fillRect(0, 0, 14, h);
+        sctx.fillRect(w - 14, 0, 14, h);
+        sctx.fillStyle = "rgba(252, 249, 244, 0.35)";
+        sctx.fillRect(14, 0, 6, h);
+        sctx.fillRect(w - 20, 0, 6, h);
+
+        // Lane foam dividers
+        sctx.strokeStyle = "rgba(246, 241, 233, 0.25)";
+        sctx.lineWidth = 2;
+        sctx.setLineDash([12, 14]);
+        sctx.lineDashOffset = -surfer.waveOffset;
+        const d1 = (getLaneX(0) + getLaneX(1)) / 2;
+        const d2 = (getLaneX(1) + getLaneX(2)) / 2;
+        [d1, d2].forEach(lx => {
+          sctx.beginPath();
+          sctx.moveTo(lx, 0);
+          sctx.lineTo(lx, h);
+          sctx.stroke();
+        });
+        sctx.setLineDash([]);
+
+        // Rolling crest ripples
+        sctx.strokeStyle = "rgba(220, 236, 238, 0.16)";
+        sctx.lineWidth = 2;
+        for (let y = surfer.waveOffset; y < h; y += 48) {
+          sctx.beginPath();
+          sctx.moveTo(26, y);
+          sctx.quadraticCurveTo(w * 0.5, y - 8, w - 26, y);
+          sctx.stroke();
+        }
+
+        // Entities
+        sctx.textAlign = "center";
+        sctx.textBaseline = "middle";
+        sctx.font = "29px sans-serif";
+        surfer.entities.forEach(e => {
+          sctx.fillText(e.emoji, getLaneX(e.lane), e.y);
+        });
+
+        // Player surfboard & rider
+        const px = surfer.visualX;
+        const py = h - 68;
+        sctx.save();
+        if (surfer.invuln > 0 && Math.floor(surfer.invuln * 12) % 2 === 0) {
+          sctx.globalAlpha = 0.45;
+        }
+        // Wake trail
+        sctx.fillStyle = "rgba(246, 241, 233, 0.35)";
+        sctx.beginPath();
+        sctx.moveTo(px - 10, py + 16);
+        sctx.lineTo(px + 10, py + 16);
+        sctx.lineTo(px + 18, py + 52);
+        sctx.lineTo(px - 18, py + 52);
+        sctx.closePath();
+        sctx.fill();
+
+        // Surfboard (warm terracotta & cream stripe)
+        sctx.fillStyle = "#B86B4B";
+        sctx.beginPath();
+        sctx.ellipse(px, py + 6, 15, 29, 0, 0, Math.PI * 2);
+        sctx.fill();
+        sctx.strokeStyle = "#F6F1E9";
+        sctx.lineWidth = 2.5;
+        sctx.beginPath();
+        sctx.moveTo(px, py - 21);
+        sctx.lineTo(px, py + 31);
+        sctx.stroke();
+
+        // Surfer emoji
+        sctx.font = "28px sans-serif";
+        sctx.fillText("🏄", px, py - 6);
+        sctx.restore();
+
+        // Popups
+        sctx.font = "bold 15px sans-serif";
+        surfer.popups.forEach(p => {
+          sctx.globalAlpha = Math.max(0, Math.min(1, p.life));
+          sctx.fillStyle = p.color;
+          sctx.fillText(p.text, p.x, p.y);
+        });
+        sctx.globalAlpha = 1;
+      }
+
+      document.getElementById("surferStartBtn").addEventListener("click", startSurfer);
+      document.getElementById("surferOverlayStartBtn").addEventListener("click", startSurfer);
+      document.getElementById("surferPauseBtn").addEventListener("click", togglePauseSurfer);
+      document.getElementById("surferLeftBtn").addEventListener("click", () => moveSurferLane(-1));
+      document.getElementById("surferRightBtn").addEventListener("click", () => moveSurferLane(1));
+
+      surferCanvas.addEventListener("pointerdown", (e) => {
+        if (!surfer.running || surfer.paused) return;
+        const rect = surferCanvas.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        if (x < rect.width / 3) surfer.lane = 0;
+        else if (x < (rect.width * 2) / 3) surfer.lane = 1;
+        else surfer.lane = 2;
+        surfer.targetX = getLaneX(surfer.lane);
+      });
+
+      /* -------------------------------------------------------------------
+         GAME 2: Bahasa Phrase Match (Memory Cards)
+      ------------------------------------------------------------------- */
+      const mem = {
+        cards: [], flippedIdx: [], locked: false,
+        moves: 0, matchedPairs: 0, seconds: 0, timer: null, started: false
+      };
+
+      function formatSec(s) {
+        return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+      }
+
+      function shuffle(arr) {
+        const copy = [...arr];
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [copy[i], copy[j]] = [copy[j], copy[i]];
+        }
+        return copy;
+      }
+
+      function updateMemHud() {
+        document.getElementById("memMoves").textContent = `Moves: ${mem.moves}`;
+        document.getElementById("memPairs").textContent = `Pairs: ${mem.matchedPairs} / ${BAHASA_PAIRS.length}`;
+        document.getElementById("memTimer").textContent = formatSec(mem.seconds);
+        document.getElementById("memBest").textContent = state.memoryBest
+          ? `Best: ${state.memoryBest.moves}m · ${formatSec(state.memoryBest.seconds)}`
+          : "Best: --";
+      }
+
+      function initMemory() {
+        clearInterval(mem.timer);
+        mem.timer = null;
+        mem.started = false;
+        mem.flippedIdx = [];
+        mem.locked = false;
+        mem.moves = 0;
+        mem.matchedPairs = 0;
+        mem.seconds = 0;
+
+        const deck = [];
+        BAHASA_PAIRS.forEach(p => {
+          deck.push({ pairId: p.id, lang: "id", text: p.idText, matched: false, flipped: false });
+          deck.push({ pairId: p.id, lang: "en", text: p.enText, matched: false, flipped: false });
+        });
+        mem.cards = shuffle(deck);
+
+        document.getElementById("memWinBanner").style.display = "none";
+        updateMemHud();
+        renderMemoryGrid();
+      }
+
+      function renderMemoryGrid() {
+        const grid = document.getElementById("memoryGrid");
+        grid.innerHTML = mem.cards.map((c, idx) => `
+          <button class="mem-card ${c.flipped ? "flipped" : ""} ${c.matched ? "matched" : ""}" type="button" data-mcard="${idx}" aria-label="${c.flipped || c.matched ? esc(c.text) : "Hidden card"}">
+            <div class="mem-inner">
+              <div class="mem-face mem-front">🌺</div>
+              <div class="mem-face mem-back ${c.lang === "id" ? "lang-id" : "lang-en"}">
+                <div class="mem-tag">${c.lang === "id" ? "Bahasa" : "English"}</div>
+                <div>${esc(c.text)}</div>
+              </div>
+            </div>
+          </button>`).join("");
+
+        grid.querySelectorAll("[data-mcard]").forEach(btn => {
+          btn.addEventListener("click", () => handleMemClick(Number(btn.getAttribute("data-mcard"))));
+        });
+      }
+
+      function handleMemClick(idx) {
+        if (mem.locked) return;
+        const card = mem.cards[idx];
+        if (!card || card.flipped || card.matched) return;
+
+        if (!mem.started) {
+          mem.started = true;
+          clearInterval(mem.timer);
+          mem.timer = setInterval(() => {
+            mem.seconds++;
+            document.getElementById("memTimer").textContent = formatSec(mem.seconds);
+          }, 1000);
+        }
+
+        card.flipped = true;
+        mem.flippedIdx.push(idx);
+        const btn = document.querySelector(`[data-mcard="${idx}"]`);
+        if (btn) btn.classList.add("flipped");
+
+        if (mem.flippedIdx.length === 2) {
+          mem.moves++;
+          const [i1, i2] = mem.flippedIdx;
+          const c1 = mem.cards[i1];
+          const c2 = mem.cards[i2];
+          mem.flippedIdx = [];
+
+          if (c1.pairId === c2.pairId) {
+            c1.matched = true;
+            c2.matched = true;
+            mem.matchedPairs++;
+            const b1 = document.querySelector(`[data-mcard="${i1}"]`);
+            const b2 = document.querySelector(`[data-mcard="${i2}"]`);
+            if (b1) b1.classList.add("matched");
+            if (b2) b2.classList.add("matched");
+            updateMemHud();
+
+            if (mem.matchedPairs === BAHASA_PAIRS.length) {
+              clearInterval(mem.timer);
+              mem.timer = null;
+              const better = !state.memoryBest ||
+                mem.moves < state.memoryBest.moves ||
+                (mem.moves === state.memoryBest.moves && mem.seconds < state.memoryBest.seconds);
+              if (better) {
+                state.memoryBest = { moves: mem.moves, seconds: mem.seconds };
+                saveState();
+                showToast("New Bahasa Match best!");
+              }
+              updateMemHud();
+              const banner = document.getElementById("memWinBanner");
+              banner.textContent = `Hebat! All 8 pairs matched in ${mem.moves} moves (${formatSec(mem.seconds)}).`;
+              banner.style.display = "block";
+            }
+          } else {
+            mem.locked = true;
+            updateMemHud();
+            setTimeout(() => {
+              c1.flipped = false;
+              c2.flipped = false;
+              const b1 = document.querySelector(`[data-mcard="${i1}"]`);
+              const b2 = document.querySelector(`[data-mcard="${i2}"]`);
+              if (b1) b1.classList.remove("flipped");
+              if (b2) b2.classList.remove("flipped");
+              mem.locked = false;
+            }, 720);
+          }
+        }
+      }
+
+      document.getElementById("memRestartBtn").addEventListener("click", initMemory);
+
+      /* -------------------------------------------------------------------
+         GAME 3: Bali Breeze Catcher (60s Basket Arcade)
+      ------------------------------------------------------------------- */
+      const canvas = document.getElementById("catcherCanvas");
+      const ctx = canvas.getContext("2d");
+
+      const ITEMS_POOL = [
+        { emoji: "🥥", pts: 10, bad: false, w: 4 },
+        { emoji: "🧴", pts: 15, bad: false, w: 3 },
+        { emoji: "🕶️", pts: 15, bad: false, w: 3 },
+        { emoji: "🥤", pts: 20, bad: false, w: 2 },
+        { emoji: "🛂", pts: 25, bad: false, w: 1 },
+        { emoji: "⛈️", pts: -15, bad: true, w: 3 }
+      ];
+
+      const game = {
+        w: 560, h: 360,
+        running: false, paused: false,
+        score: 0, timeLeft: 60, combo: 1,
+        playerX: 280, playerW: 74, playerSpeed: 330,
+        items: [], popups: [],
+        keys: { left: false, right: false },
+        rafId: null, lastTs: 0, spawnTimer: 0, secTimer: null
+      };
+
+      function pickPoolItem() {
+        const totalW = ITEMS_POOL.reduce((a, b) => a + b.w, 0);
+        let r = Math.random() * totalW;
+        for (const it of ITEMS_POOL) {
+          r -= it.w;
+          if (r <= 0) return it;
+        }
+        return ITEMS_POOL[0];
+      }
+
+      function resizeCatcherCanvas() {
+        const shell = canvas.parentElement;
+        if (!shell) return;
+        const rect = shell.getBoundingClientRect();
+        const width = Math.max(260, Math.round(rect.width || 560));
+        const height = 360;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        canvas.style.height = height + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        game.w = width;
+        game.h = height;
+        game.playerX = Math.max(game.playerW / 2, Math.min(game.w - game.playerW / 2, game.playerX));
+        drawCatcher();
+      }
+
+      function updateCatcherHud() {
+        document.getElementById("catcherScore").textContent = `Score: ${game.score}`;
+        document.getElementById("catcherTime").textContent = `${Math.max(0, game.timeLeft)}s`;
+        document.getElementById("catcherCombo").textContent = `x${game.combo}`;
+        document.getElementById("catcherBest").textContent = `High Score: ${state.catcherBest}`;
+      }
+
+      function startCatcher() {
+        cancelAnimationFrame(game.rafId);
+        clearInterval(game.secTimer);
+
+        game.running = true;
+        game.paused = false;
+        game.score = 0;
+        game.timeLeft = 60;
+        game.combo = 1;
+        game.items = [];
+        game.popups = [];
+        game.playerX = game.w / 2;
+        game.spawnTimer = 0.2;
+        game.lastTs = performance.now();
+
+        document.getElementById("catcherOverlay").classList.add("hidden");
+        document.getElementById("catcherPauseBtn").disabled = false;
+        document.getElementById("catcherPauseBtn").textContent = "Pause";
+        document.getElementById("catcherStartBtn").textContent = "Restart";
+        updateCatcherHud();
+
+        game.secTimer = setInterval(() => {
+          if (!game.running || game.paused) return;
+          game.timeLeft--;
+          updateCatcherHud();
+          if (game.timeLeft <= 0) finishCatcher();
+        }, 1000);
+
+        game.rafId = requestAnimationFrame(loopCatcher);
+      }
+
+      function finishCatcher() {
+        game.running = false;
+        game.paused = false;
+        cancelAnimationFrame(game.rafId);
+        clearInterval(game.secTimer);
+        document.getElementById("catcherPauseBtn").disabled = true;
+
+        let isNewBest = false;
+        if (game.score > state.catcherBest) {
+          state.catcherBest = game.score;
+          saveState();
+          isNewBest = true;
+          showToast("New Breeze Catcher high score!");
+        }
+        updateCatcherHud();
+
+        document.getElementById("overlayTitle").textContent =
+          isNewBest ? `New Best: ${game.score}!` : `Time's Up! Score: ${game.score}`;
+        document.getElementById("overlayDesc").textContent =
+          `High score: ${state.catcherBest}. Ready for another 60-second breeze?`;
+        document.getElementById("overlayStartBtn").textContent = "Play Again";
+        document.getElementById("catcherOverlay").classList.remove("hidden");
+      }
+
+      function togglePauseCatcher() {
+        if (!game.running) return;
+        game.paused = !game.paused;
+        document.getElementById("catcherPauseBtn").textContent = game.paused ? "Resume" : "Pause";
+        if (!game.paused) {
+          game.lastTs = performance.now();
+          game.rafId = requestAnimationFrame(loopCatcher);
+        }
+      }
+
+      function loopCatcher(ts) {
+        if (!game.running || game.paused) return;
+        const dt = Math.min(0.05, (ts - game.lastTs) / 1000);
+        game.lastTs = ts;
+
+        if (game.keys.left) game.playerX -= game.playerSpeed * dt;
+        if (game.keys.right) game.playerX += game.playerSpeed * dt;
+        game.playerX = Math.max(game.playerW / 2 + 6, Math.min(game.w - game.playerW / 2 - 6, game.playerX));
+
+        game.spawnTimer -= dt;
+        if (game.spawnTimer <= 0) {
+          const tpl = pickPoolItem();
+          const speedBoost = (60 - game.timeLeft) * 1.4;
+          game.items.push({
+            ...tpl,
+            x: 24 + Math.random() * Math.max(40, game.w - 48),
+            y: -24,
+            speed: 115 + Math.random() * 55 + speedBoost
+          });
+          game.spawnTimer = Math.max(0.38, 0.78 - (60 - game.timeLeft) * 0.005);
+        }
+
+        const basketTop = game.h - 56;
+        const basketLeft = game.playerX - game.playerW / 2;
+        const basketRight = game.playerX + game.playerW / 2;
+
+        for (let i = game.items.length - 1; i >= 0; i--) {
+          const it = game.items[i];
+          it.y += it.speed * dt;
+
+          if (it.y >= basketTop - 10 && it.y <= basketTop + 26 && it.x >= basketLeft - 12 && it.x <= basketRight + 12) {
+            if (it.bad) {
+              game.score = Math.max(0, game.score + it.pts);
+              game.combo = 1;
+              game.popups.push({ x: it.x, y: basketTop - 8, text: "OOPS -15", color: "#965236", life: 0.9 });
+            } else {
+              const gain = it.pts * game.combo;
+              game.score += gain;
+              game.popups.push({
+                x: it.x, y: basketTop - 8,
+                text: game.combo > 1 ? `+${gain} x${game.combo}` : `+${gain}`,
+                color: "#4E5B45", life: 0.85
+              });
+              game.combo = Math.min(4, game.combo + 1);
+            }
+            updateCatcherHud();
+            game.items.splice(i, 1);
+            continue;
+          }
+
+          if (it.y > game.h + 28) game.items.splice(i, 1);
+        }
+
+        for (let i = game.popups.length - 1; i >= 0; i--) {
+          game.popups[i].y -= 42 * dt;
+          game.popups[i].life -= dt;
+          if (game.popups[i].life <= 0) game.popups.splice(i, 1);
+        }
+
+        drawCatcher();
+        game.rafId = requestAnimationFrame(loopCatcher);
+      }
+
+      function drawCatcher() {
+        const w = game.w, h = game.h;
+        ctx.clearRect(0, 0, w, h);
+
+        // Warm earthy sand + ocean teal sky gradient
+        const sky = ctx.createLinearGradient(0, 0, 0, h);
+        sky.addColorStop(0, "#EBCBB6");
+        sky.addColorStop(0.62, "#EAE0CF");
+        sky.addColorStop(0.82, "#B84312");
+        sky.addColorStop(0.84, "#DFD0B8");
+        sky.addColorStop(1, "#CBB89B");
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, w, h);
+
+        // Soft ochre sun
+        ctx.beginPath();
+        ctx.arc(w * 0.82, 58, 28, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(232, 198, 134, 0.82)";
+        ctx.fill();
+
+        // Falling items
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.font = "28px sans-serif";
+        game.items.forEach(it => ctx.fillText(it.emoji, it.x, it.y));
+
+        // Woven driftwood/clay beach basket
+        const bx = game.playerX - game.playerW / 2;
+        const by = h - 56;
+        ctx.fillStyle = "#8A6A4E";
+        ctx.beginPath();
+        ctx.moveTo(bx, by);
+        ctx.lineTo(bx + game.playerW, by);
+        ctx.lineTo(bx + game.playerW - 10, by + 28);
+        ctx.lineTo(bx + 10, by + 28);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "#5F4632";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = "#B86B4B";
+        ctx.fillRect(bx - 3, by - 5, game.playerW + 6, 8);
+
+        ctx.font = "bold 14px sans-serif";
+        game.popups.forEach(p => {
+          ctx.globalAlpha = Math.max(0, Math.min(1, p.life));
+          ctx.fillStyle = p.color;
+          ctx.fillText(p.text, p.x, p.y);
+        });
+        ctx.globalAlpha = 1;
+      }
+
+      document.getElementById("catcherStartBtn").addEventListener("click", startCatcher);
+      document.getElementById("overlayStartBtn").addEventListener("click", startCatcher);
+      document.getElementById("catcherPauseBtn").addEventListener("click", togglePauseCatcher);
+
+      // Shared keyboard controls for active game
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") {
+          game.keys.left = true;
+          if (document.getElementById("game-surfer").classList.contains("active") && surfer.running && !surfer.paused && !e.repeat) {
+            moveSurferLane(-1);
+          }
+        }
+        if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") {
+          game.keys.right = true;
+          if (document.getElementById("game-surfer").classList.contains("active") && surfer.running && !surfer.paused && !e.repeat) {
+            moveSurferLane(1);
+          }
+        }
+      });
+      window.addEventListener("keyup", (e) => {
+        if (e.key === "ArrowLeft" || e.key === "a" || e.key === "A") game.keys.left = false;
+        if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") game.keys.right = false;
+      });
+
+      // On-screen hold buttons for Catcher
+      const bindHold = (el, dir) => {
+        const setOn = (e) => { e.preventDefault(); game.keys[dir] = true; };
+        const setOff = () => { game.keys[dir] = false; };
+        el.addEventListener("pointerdown", setOn);
+        el.addEventListener("pointerup", setOff);
+        el.addEventListener("pointerleave", setOff);
+        el.addEventListener("pointercancel", setOff);
+      };
+      bindHold(document.getElementById("moveLeftBtn"), "left");
+      bindHold(document.getElementById("moveRightBtn"), "right");
+
+      let dragging = false;
+      function movePlayerToPointer(clientX) {
+        const rect = canvas.getBoundingClientRect();
+        const x = clientX - rect.left;
+        game.playerX = Math.max(game.playerW / 2 + 6, Math.min(game.w - game.playerW / 2 - 6, x));
+      }
+      canvas.addEventListener("pointerdown", (e) => {
+        if (!game.running || game.paused) return;
+        dragging = true;
+        movePlayerToPointer(e.clientX);
+      });
+      canvas.addEventListener("pointermove", (e) => {
+        if (!dragging || !game.running || game.paused) return;
+        movePlayerToPointer(e.clientX);
+      });
+      window.addEventListener("pointerup", () => { dragging = false; });
+
+      window.addEventListener("resize", () => {
+        resizeSurferCanvas();
+        resizeCatcherCanvas();
+      });
+
+      /* ===================================================================
+         10B. INDEXEDDB STORAGE FOR PHOTOS & PHOTO SCAVENGER HUNT
+      =================================================================== */
+      const PHOTO_LOCATIONS = [
+        "Paradisus by Meliá",
+        "Nusa Dua Beach",
+        "Bali Collection",
+        "Carla Spa",
+        "Sundays Beach Club",
+        "Kuta",
+        "Seminyak",
+        "Other"
+      ];
+
+      const HUNT_CATEGORIES = [
+        { id: "resort", filterLabel: "Resort", label: "Around the Resort", emoji: "🏛️" },
+        { id: "room",   filterLabel: "Room",   label: "In the Room",       emoji: "🛏️" },
+        { id: "beach",  filterLabel: "Beach",  label: "On the Beach",      emoji: "🏖️" },
+        { id: "bars",   filterLabel: "Bars",   label: "At the Bars",       emoji: "🍹" }
+      ];
+
+      const HUNT_CHALLENGES = [
+        // Around the Resort
+        { id: "rh_lobby",  cat: "resort", title: "Grand Lobby & Ceiling",         prompt: "Snap the dramatic Balinese timber ceiling or chandelier." },
+        { id: "rh_pool",   cat: "resort", title: "Lagoon Pool Deck or Bridge",    prompt: "Strike a pose beside the winding lagoon pool." },
+        { id: "rh_garden", cat: "resort", title: "Garden Path or Lotus Pond",     prompt: "Find a frangipani bloom, lush walkway, or lotus pond." },
+        // In the Room
+        { id: "rh_view",   cat: "room",   title: "Balcony / Terrace View",        prompt: "Frame the view out over the palms, gardens, or pools." },
+        { id: "rh_coffee", cat: "room",   title: "Morning Coffee & Lounge",       prompt: "Cozy morning brew or suite chill-out moment." },
+        { id: "rh_towel",  cat: "room",   title: "Towel Art or Room Detail",      prompt: "Best towel creation, welcome treat, or favourite detail." },
+        // On the Beach
+        { id: "rh_sand",   cat: "beach",  title: "Feet in the Sand",              prompt: "Classic Nusa Dua shoreline shot with water lapping." },
+        { id: "rh_golden", cat: "beach",  title: "Golden Hour / Sunrise",         prompt: "Early morning glow or warm light over the ocean." },
+        { id: "rh_palm",   cat: "beach",  title: "Beach Lounger & Palm Shadows",  prompt: "Relaxed cabana, umbrella, or swaying palm shadow shot." },
+        // At the Bars
+        { id: "rh_swimup", cat: "bars",   title: "Poolside / Swim-Up Bar Cheers", prompt: "Raise a cold drink by the pool bar." },
+        { id: "rh_sunset", cat: "bars",   title: "Sunset Cocktail or Mocktail",   prompt: "Tropical sip with the beachfront bar backdrop." },
+        { id: "rh_night",  cat: "bars",   title: "Evening Lounge / Nightcap",     prompt: "Warm lights, live music, or relaxed nightcap vibe." }
+      ];
+
+      let huntFilter = "all";
+
+      let idb = null;
+      let idbFailed = false;
+      let albumPhotos = [];
+      let photoFilter = "All";
+      let huntPhotos = {}; // { [challengeId]: { insp: dataUrl, shot: dataUrl } }
+
+      function openPhotoDB() {
+        return new Promise((resolve) => {
+          try {
+            if (!window.indexedDB) {
+              idbFailed = true;
+              resolve(null);
+              return;
+            }
+            const req = indexedDB.open("bali_trip_photos_v1", 1);
+            req.onupgradeneeded = (e) => {
+              const db = e.target.result;
+              if (!db.objectStoreNames.contains("photos")) {
+                db.createObjectStore("photos", { keyPath: "id" });
+              }
+              if (!db.objectStoreNames.contains("hunt")) {
+                db.createObjectStore("hunt", { keyPath: "id" });
+              }
+            };
+            req.onsuccess = (e) => {
+              idb = e.target.result;
+              resolve(idb);
+            };
+            req.onerror = () => {
+              idbFailed = true;
+              resolve(null);
+            };
+          } catch {
+            idbFailed = true;
+            resolve(null);
+          }
+        });
+      }
+
+      function idbGetAll(storeName) {
+        return new Promise((resolve) => {
+          if (!idb) return resolve([]);
+          try {
+            const tx = idb.transaction(storeName, "readonly");
+            const req = tx.objectStore(storeName).getAll();
+            req.onsuccess = () => resolve(req.result || []);
+            req.onerror = () => resolve([]);
+          } catch {
+            resolve([]);
+          }
+        });
+      }
+
+      function idbPut(storeName, record) {
+        return new Promise((resolve) => {
+          if (!idb) return resolve(false);
+          try {
+            const tx = idb.transaction(storeName, "readwrite");
+            tx.objectStore(storeName).put(record);
+            tx.oncomplete = () => resolve(true);
+            tx.onerror = () => resolve(false);
+          } catch {
+            resolve(false);
+          }
+        });
+      }
+
+      function idbDelete(storeName, key) {
+        return new Promise((resolve) => {
+          if (!idb) return resolve(false);
+          try {
+            const tx = idb.transaction(storeName, "readwrite");
+            tx.objectStore(storeName).delete(key);
+            tx.oncomplete = () => resolve(true);
+            tx.onerror = () => resolve(false);
+          } catch {
+            resolve(false);
+          }
+        });
+      }
+
+      function compressImageFile(file, maxSide = 1200, quality = 0.78) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onerror = () => reject(new Error("Read error"));
+          reader.onload = () => {
+            const img = new Image();
+            img.onerror = () => resolve(reader.result);
+            img.onload = () => {
+              let { width, height } = img;
+              if (width > maxSide || height > maxSide) {
+                if (width >= height) {
+                  height = Math.round((height * maxSide) / width);
+                  width = maxSide;
+                } else {
+                  width = Math.round((width * maxSide) / height);
+                  height = maxSide;
+                }
+              }
+              const c = document.createElement("canvas");
+              c.width = width;
+              c.height = height;
+              const g = c.getContext("2d");
+              if (!g) return resolve(reader.result);
+              g.drawImage(img, 0, 0, width, height);
+              resolve(c.toDataURL("image/jpeg", quality));
+            };
+            img.src = reader.result;
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      /* Lightbox controller */
+      let activeLightbox = null;
+      const lightboxModal = document.getElementById("lightboxModal");
+      function openLightbox({ src, caption, sub, filename, onDelete }) {
+        activeLightbox = { onDelete };
+        document.getElementById("lightboxImg").src = src;
+        document.getElementById("lightboxCap").textContent = caption || "Bali Trip Photo";
+        document.getElementById("lightboxSub").textContent = sub || "";
+        const dl = document.getElementById("lightboxDownload");
+        dl.href = src;
+        dl.download = filename || "bali-photo.jpg";
+        document.getElementById("lightboxDelete").style.display = onDelete ? "inline-flex" : "none";
+        lightboxModal.classList.add("open");
+      }
+      function closeLightbox() {
+        lightboxModal.classList.remove("open");
+        activeLightbox = null;
+      }
+      document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+      lightboxModal.addEventListener("click", (e) => { if (e.target === lightboxModal) closeLightbox(); });
+      document.getElementById("lightboxDelete").addEventListener("click", () => {
+        if (!activeLightbox || !activeLightbox.onDelete) return;
+        const fn = activeLightbox.onDelete;
+        closeLightbox();
+        fn();
+      });
+
+      /* Album Rendering */
+      function renderPhotoFilters() {
+        const filters = ["All", ...PHOTO_LOCATIONS];
+        document.getElementById("photoFilters").innerHTML = filters.map(loc =>
+          `<button class="filter-pill ${photoFilter === loc ? "active" : ""}" type="button" data-locfilter="${esc(loc)}">${esc(loc)}</button>`
+        ).join("");
+      }
+
+      function renderPhotos() {
+        document.getElementById("idbWarning").style.display = idbFailed ? "block" : "none";
+        document.getElementById("photosCountBadge").textContent =
+          `${albumPhotos.length} ${albumPhotos.length === 1 ? "Photo" : "Photos"}`;
+        renderPhotoFilters();
+
+        const visible = albumPhotos
+          .filter(p => photoFilter === "All" || p.location === photoFilter)
+          .sort((a, b) => (b.dateAdded || "").localeCompare(a.dateAdded || ""));
+
+        const container = document.getElementById("photoGalleryContainer");
+        if (visible.length === 0) {
+          container.innerHTML = `<div class="empty-state">${
+            albumPhotos.length === 0
+              ? "No trip photos yet. Tap <strong>Snap or Upload Photos</strong> above to start your offline Bali album!"
+              : `No photos tagged "${esc(photoFilter)}" yet.`
+          }</div>`;
+          return;
+        }
+
+        container.innerHTML = `<div class="photo-gallery">${visible.map(p => {
+          const dStr = p.dateAdded ? new Date(p.dateAdded).toLocaleDateString([], { day: "numeric", month: "short" }) : "";
+          return `
+            <button class="photo-tile" type="button" data-viewphoto="${esc(p.id)}">
+              <img src="${p.dataUrl}" alt="${esc(p.caption || p.location)}" loading="lazy" />
+              <div class="photo-tile-meta">
+                <div class="photo-tile-cap">${esc(p.caption || p.location)}</div>
+                <div class="photo-tile-sub">${esc(p.location)}${dStr ? " · " + esc(dStr) : ""}</div>
+              </div>
+            </button>`;
+        }).join("")}</div>`;
+      }
+
+      document.getElementById("photoFilters").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-locfilter]");
+        if (!btn) return;
+        photoFilter = btn.getAttribute("data-locfilter");
+        renderPhotos();
+      });
+
+      document.getElementById("photoGalleryContainer").addEventListener("click", (e) => {
+        const tile = e.target.closest("[data-viewphoto]");
+        if (!tile) return;
+        const id = tile.getAttribute("data-viewphoto");
+        const p = albumPhotos.find(x => x.id === id);
+        if (!p) return;
+        const dStr = p.dateAdded ? new Date(p.dateAdded).toLocaleString([], { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
+        openLightbox({
+          src: p.dataUrl,
+          caption: p.caption || p.location,
+          sub: `${p.location}${dStr ? " · " + dStr : ""}`,
+          filename: `bali-${p.location.toLowerCase().replace(/[^a-z0-9]+/g, "-")}.jpg`,
+          onDelete: () => {
+            openConfirm("Delete Photo?", "Remove this photo from your offline device album?", async () => {
+              albumPhotos = albumPhotos.filter(x => x.id !== id);
+              await idbDelete("photos", id);
+              renderPhotos();
+              showToast("Photo deleted");
+            });
+          }
+        });
+      });
+
+      document.getElementById("photoFileInput").addEventListener("change", async (e) => {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+        const caption = document.getElementById("photoCaptionInput").value.trim();
+        const location = document.getElementById("photoLocationSelect").value;
+        showToast(files.length > 1 ? `Saving ${files.length} photos…` : "Saving photo…");
+
+        for (const file of files) {
+          try {
+            const dataUrl = await compressImageFile(file, 1200, 0.78);
+            const rec = {
+              id: "ph_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 6),
+              dataUrl,
+              caption,
+              location,
+              dateAdded: new Date().toISOString()
+            };
+            albumPhotos.push(rec);
+            await idbPut("photos", rec);
+          } catch {
+            // Skip unreadable file cleanly
+          }
+        }
+
+        document.getElementById("photoCaptionInput").value = "";
+        e.target.value = "";
+        renderPhotos();
+        showToast(idbFailed ? "Added for this session" : "Saved offline to album!");
+      });
+
+
+      /* Photos Sub-Tab Toggle (Trip Album | Photo Hunt) */
+      document.getElementById("photoSubNav").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-psub]");
+        if (!btn) return;
+        const target = btn.getAttribute("data-psub");
+        document.querySelectorAll("#photoSubNav .photo-sub-btn").forEach(b => b.classList.toggle("active", b === btn));
+        document.querySelectorAll("#tab-photos .photo-subpanel").forEach(p => p.classList.toggle("active", p.id === `psub-${target}`));
+      });
+
+      /* Paradisus Resort Photo Scavenger Hunt Rendering */
+      function renderHuntFilters() {
+        const el = document.getElementById("huntFilters");
+        if (!el) return;
+        const pills = [{ id: "all", filterLabel: "All" }, ...HUNT_CATEGORIES];
+        el.innerHTML = pills.map(p =>
+          `<button class="filter-pill ${huntFilter === p.id ? "active" : ""}" type="button" data-hfilter="${p.id}">${esc(p.filterLabel)}</button>`
+        ).join("");
+      }
+
+      function renderHunt() {
+        renderHuntFilters();
+        const completed = HUNT_CHALLENGES.filter(c => huntPhotos[c.id] && huntPhotos[c.id].shot).length;
+        const total = HUNT_CHALLENGES.length;
+        document.getElementById("huntProgressBadge").textContent = `${completed} / ${total} Spots Found`;
+        document.getElementById("huntProgressFill").style.width = `${Math.round((completed / total) * 100)}%`;
+        const banner = document.getElementById("huntCompleteBanner");
+        if (banner) banner.style.display = completed === total && total > 0 ? "block" : "none";
+
+        const catsToShow = huntFilter === "all"
+          ? HUNT_CATEGORIES
+          : HUNT_CATEGORIES.filter(c => c.id === huntFilter);
+
+        document.getElementById("huntList").innerHTML = catsToShow.map(cat => {
+          const items = HUNT_CHALLENGES.filter(c => c.cat === cat.id);
+          const catDone = items.filter(c => huntPhotos[c.id] && huntPhotos[c.id].shot).length;
+          return `
+            <div>
+              <div class="hunt-cat-head">
+                <h4 class="hunt-cat-title"><span>${cat.emoji}</span><span>${esc(cat.label)}</span></h4>
+                <span class="badge badge-sand">${catDone} / ${items.length}</span>
+              </div>
+              <div class="hunt-grid">
+                ${items.map(c => {
+                  const shot = huntPhotos[c.id] && huntPhotos[c.id].shot;
+                  const inputId = `hs_${c.id}`;
+                  return `
+                    <div class="hunt-card ${shot ? "done" : ""}" style="display:flex;flex-direction:column;gap:8px;">
+                      <div class="hunt-head" style="margin-bottom:0;">
+                        <div style="min-width:0;flex:1;">
+                          <h5 class="hunt-title">${esc(c.title)}</h5>
+                          <p class="hunt-prompt">${esc(c.prompt)}</p>
+                        </div>
+                        <span class="badge ${shot ? "badge-sage" : "badge-sand"}">${shot ? "Found ✓" : "To Do"}</span>
+                      </div>
+                      ${shot
+                        ? `<img class="hunt-slot-preview" src="${shot}" alt="${esc(c.title)}" data-huntview="${c.id}" />`
+                        : `<div class="hunt-slot-empty"><span style="font-size:1.3rem;">📸</span><span>Tap below to snap or upload</span></div>`}
+                      <div class="hunt-slot-actions">
+                        <label class="btn btn-sm ${shot ? "btn-outline" : "btn-primary"}" for="${inputId}">${shot ? "Replace" : "Snap / Upload"}</label>
+                        <input id="${inputId}" type="file" accept="image/*" capture="environment" data-huntup="${c.id}" style="display:none;" />
+                        ${shot ? `<button class="btn btn-sm btn-danger-outline" type="button" data-huntdel="${c.id}" aria-label="Clear photo for ${esc(c.title)}">Clear</button>` : ""}
+                      </div>
+                    </div>`;
+                }).join("")}
+              </div>
+            </div>`;
+        }).join("");
+      }
+
+      document.getElementById("huntFilters").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-hfilter]");
+        if (!btn) return;
+        huntFilter = btn.getAttribute("data-hfilter");
+        renderHunt();
+      });
+
+      document.getElementById("huntList").addEventListener("change", async (e) => {
+        const cid = e.target.getAttribute("data-huntup");
+        if (!cid) return;
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        try {
+          const dataUrl = await compressImageFile(file, 1000, 0.78);
+          huntPhotos[cid] = { shot: dataUrl };
+          await idbPut("hunt", { id: cid, shot: dataUrl });
+          renderHunt();
+          showToast("Spot captured & saved offline!");
+        } catch {
+          showToast("Couldn't read image file");
+        }
+        e.target.value = "";
+      });
+
+      document.getElementById("huntList").addEventListener("click", (e) => {
+        const del = e.target.closest("[data-huntdel]");
+        if (del) {
+          const cid = del.getAttribute("data-huntdel");
+          delete huntPhotos[cid];
+          idbDelete("hunt", cid);
+          renderHunt();
+          showToast("Spot photo cleared");
+          return;
+        }
+        const view = e.target.closest("[data-huntview]");
+        if (view) {
+          const cid = view.getAttribute("data-huntview");
+          const ch = HUNT_CHALLENGES.find(x => x.id === cid);
+          const src = huntPhotos[cid] && huntPhotos[cid].shot;
+          if (!src || !ch) return;
+          openLightbox({
+            src,
+            caption: ch.title,
+            sub: ch.prompt,
+            filename: `${cid}.jpg`,
+            onDelete: () => {
+              delete huntPhotos[cid];
+              idbDelete("hunt", cid);
+              renderHunt();
+              showToast("Spot photo cleared");
+            }
+          });
+        }
+      });
+
+      async function initPhotoStorage() {
+        await openPhotoDB();
+        albumPhotos = await idbGetAll("photos");
+        const huntRows = await idbGetAll("hunt");
+        huntPhotos = {};
+        huntRows.forEach(r => {
+          if (r.shot) huntPhotos[r.id] = { shot: r.shot };
+        });
+        renderPhotos();
+        renderHunt();
+      }
+
+
+      /* ===================================================================
+         11. INITIALIZE APP
+      =================================================================== */
+
+      /* Generate crisp 180x180 PNG apple-touch-icon for iOS Home Screen */
+      function initTouchIcon() {
+        try {
+          const link = document.getElementById("appleTouchIcon");
+          if (!link) return;
+          const c = document.createElement("canvas");
+          c.width = 180;
+          c.height = 180;
+          const g = c.getContext("2d");
+          if (!g) return;
+          // Deep ocean teal rounded background
+          g.fillStyle = "#B84312";
+          g.fillRect(0, 0, 180, 180);
+          // Warm terracotta ring
+          g.beginPath();
+          g.arc(90, 72, 32, 0, Math.PI * 2);
+          g.fillStyle = "#E09A56";
+          g.fill();
+          // Sandstone sun core
+          g.beginPath();
+          g.arc(90, 72, 22, 0, Math.PI * 2);
+          g.fillStyle = "#E8DEC8";
+          g.fill();
+          // Darker ocean wave
+          g.beginPath();
+          g.moveTo(0, 114);
+          g.quadraticCurveTo(45, 92, 90, 114);
+          g.quadraticCurveTo(135, 136, 180, 114);
+          g.lineTo(180, 180);
+          g.lineTo(0, 180);
+          g.closePath();
+          g.fillStyle = "#5A2410";
+          g.fill();
+          // Subtle crest line
+          g.beginPath();
+          g.moveTo(22, 140);
+          g.quadraticCurveTo(56, 124, 90, 140);
+          g.quadraticCurveTo(124, 156, 158, 140);
+          g.strokeStyle = "#E8DEC8";
+          g.lineWidth = 6;
+          g.lineCap = "round";
+          g.stroke();
+          link.href = c.toDataURL("image/png");
+        } catch {
+          // Keeps embedded SVG data URI fallback silently
+        }
+      }
+
+      window.addEventListener("load", () => {
+        initTouchIcon();
+        buildNav();
+        updateCountdown();
+        clearInterval(countdownTimer);
+        countdownTimer = setInterval(updateCountdown, 1000);
+        renderExplore();
+        renderWeather();
+        updateSurferHud();
+        initMemory();
+        updateCatcherHud();
+        resizeSurferCanvas();
+        resizeCatcherCanvas();
+        initPhotoStorage();
+        switchTab(state.activeTab || "home");
+      });
+    })();
+  </script>
+</body>
+</html>
