@@ -2397,6 +2397,136 @@
       border-radius: var(--radius-md);
       background: var(--bg-sand-soft);
     }
+    /* Live Data Feeds: Weather & AUD/IDR Converter */
+    .live-card {
+      background: linear-gradient(145deg, #EFE3D2 0%, #E7D5C1 100%);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--teal-700);
+      border-radius: var(--radius-lg);
+      padding: 15px 17px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .live-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .live-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .live-refresh-btn {
+      padding: 4px 10px;
+      font-size: 0.74rem;
+      min-height: 28px;
+      border-radius: 999px;
+    }
+    .live-rate-headline {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--teal-900);
+      line-height: 1.2;
+    }
+    .live-meta {
+      font-size: 0.75rem;
+      color: var(--taupe-700);
+      margin-top: 3px;
+    }
+    .fx-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 8px;
+      align-items: end;
+      margin-top: 12px;
+    }
+    .fx-field label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--taupe-700);
+      margin-bottom: 4px;
+    }
+    .fx-input {
+      width: 100%;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #FAF6F0;
+      color: var(--ink-900);
+      font-family: inherit;
+    }
+    .fx-input:focus {
+      outline: none;
+      border-color: var(--teal-700);
+      box-shadow: 0 0 0 2px rgba(184, 67, 18, 0.16);
+    }
+    .fx-swap {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--taupe-700);
+      padding-bottom: 10px;
+      text-align: center;
+    }
+    .live-wx-main {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 6px 0 12px;
+    }
+    .live-wx-icon {
+      font-size: 2.3rem;
+      line-height: 1;
+    }
+    .live-wx-temp {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--teal-900);
+      line-height: 1.05;
+    }
+    .live-wx-cond {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-700);
+      margin-top: 2px;
+    }
+    .live-wx-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .live-wx-stat {
+      background: rgba(250, 246, 240, 0.85);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+    .live-wx-stat-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--taupe-700);
+    }
+    .live-wx-stat-val {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--teal-900);
+      margin-top: 2px;
+    }
+
   </style>
 </head>
 <body>
@@ -2496,6 +2626,31 @@
             </div>
           </div>
         </details>
+      </div>
+
+      <div class="live-card" id="fxCard">
+        <div class="live-head">
+          <div>
+            <h3 class="card-title" style="font-size:1.02rem;">AUD ↔ IDR Exchange Rate</h3>
+            <div class="live-rate-headline" id="fxRateHeadline">1 AUD ≈ 12,000 IDR</div>
+            <div class="live-meta" id="fxMeta">Estimated offline rate · tap Refresh when online</div>
+          </div>
+          <div class="live-controls">
+            <span class="badge badge-ochre" id="fxStatusBadge">Estimated</span>
+            <button class="btn btn-outline live-refresh-btn" type="button" id="fxRefreshBtn">↻ Refresh</button>
+          </div>
+        </div>
+        <div class="fx-grid">
+          <div class="fx-field">
+            <label for="fxAudInput">AUD ($)</label>
+            <input class="fx-input" id="fxAudInput" type="number" inputmode="decimal" min="0" step="any" value="100" aria-label="Amount in Australian Dollars" />
+          </div>
+          <div class="fx-swap" aria-hidden="true">⇄</div>
+          <div class="fx-field">
+            <label for="fxIdrInput">IDR (Rp)</label>
+            <input class="fx-input" id="fxIdrInput" type="number" inputmode="decimal" min="0" step="any" value="1200000" aria-label="Amount in Indonesian Rupiah" />
+          </div>
+        </div>
       </div>
     </section>
 
@@ -2912,6 +3067,33 @@
 
     <!-- 4. WEATHER TAB -->
     <section class="tab-panel" id="tab-weather" aria-label="Nusa Dua Weather Forecast">
+      <div class="live-card" id="liveWeatherCard">
+        <div class="live-head">
+          <div>
+            <h3 class="card-title" style="font-size:1.05rem;">Live Conditions · Nusa Dua</h3>
+            <div class="live-meta" id="liveWxMeta">Offline · showing saved forecast</div>
+          </div>
+          <div class="live-controls">
+            <span class="badge badge-ochre" id="liveWxBadge">Snapshot</span>
+            <button class="btn btn-outline live-refresh-btn" type="button" id="wxRefreshBtn">↻ Refresh</button>
+          </div>
+        </div>
+        <div id="liveWxBody">
+          <div class="live-wx-main">
+            <div class="live-wx-icon" aria-hidden="true">🌤️</div>
+            <div>
+              <div class="live-wx-temp">29°C</div>
+              <div class="live-wx-cond">Warm &amp; humid (snapshot)</div>
+            </div>
+          </div>
+          <div class="live-wx-stats">
+            <div class="live-wx-stat"><div class="live-wx-stat-label">Feels Like</div><div class="live-wx-stat-val">33°C</div></div>
+            <div class="live-wx-stat"><div class="live-wx-stat-label">Humidity</div><div class="live-wx-stat-val">78%</div></div>
+            <div class="live-wx-stat"><div class="live-wx-stat-label">Wind</div><div class="live-wx-stat-val">14 km/h</div></div>
+          </div>
+        </div>
+      </div>
+
       <div class="card">
         <div class="card-header">
           <div>
@@ -2958,8 +3140,8 @@
       <div class="card">
         <div class="card-header">
           <div>
-            <h3 class="card-title">Extended Forecast (29 Dec – 5 Jan)</h3>
-            <p class="card-subtitle">High / Low in °C · Snapshot pulled 23 Dec 2026</p>
+            <h3 class="card-title" id="forecastTitle">7-Day Forecast · Nusa Dua</h3>
+            <p class="card-subtitle" id="forecastSubtitle">High / Low in °C · Built-in snapshot (updates automatically when online)</p>
           </div>
         </div>
         <div class="forecast-list" id="forecastList"></div>
@@ -4246,18 +4428,69 @@
       });
 
       /* ===================================================================
-         8. WEATHER TAB
+         8. WEATHER TAB (Open-Meteo Live Feed + Offline Cache)
       =================================================================== */
-      function renderWeather() {
-        const minT = 24, maxT = 31, span = maxT - minT;
-        document.getElementById("forecastList").innerHTML = WEATHER_FORECAST.map(f => {
-          const leftPct = Math.round(((f.lo - minT) / span) * 100);
+      const WX_CACHE_KEY = "bali_mayhem_weather_v1";
+      const WX_API_URL = "https://api.open-meteo.com/v1/forecast?latitude=-8.795&longitude=115.225&current=temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max&timezone=Asia%2FMakassar&forecast_days=7";
+
+      function wmoToInfo(code) {
+        const c = Number(code);
+        if (c === 0) return { icon: "☀️", desc: "Clear sky" };
+        if (c === 1) return { icon: "🌤️", desc: "Mainly clear" };
+        if (c === 2) return { icon: "⛅", desc: "Partly cloudy" };
+        if (c === 3) return { icon: "☁️", desc: "Overcast" };
+        if (c === 45 || c === 48) return { icon: "🌫️", desc: "Hazy / fog" };
+        if (c >= 51 && c <= 57) return { icon: "🌦️", desc: "Light drizzle" };
+        if (c >= 61 && c <= 65) return { icon: "🌧️", desc: "Rain showers" };
+        if (c >= 66 && c <= 67) return { icon: "🌧️", desc: "Heavy rain" };
+        if (c >= 80 && c <= 82) return { icon: "🌦️", desc: "Passing showers" };
+        if (c >= 95) return { icon: "⛈️", desc: "Thunderstorm" };
+        return { icon: "🌤️", desc: "Tropical mix" };
+      }
+
+      function formatUpdatedStamp(isoOrMs) {
+        try {
+          const d = new Date(isoOrMs);
+          return d.toLocaleString("en-AU", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+        } catch {
+          return "recently";
+        }
+      }
+
+      function readWxCache() {
+        try {
+          const raw = localStorage.getItem(WX_CACHE_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch {
+          return null;
+        }
+      }
+
+      function writeWxCache(payload) {
+        try {
+          localStorage.setItem(WX_CACHE_KEY, JSON.stringify(payload));
+        } catch {}
+      }
+
+      function renderForecastRows(rows) {
+        const lows = rows.map(r => r.lo);
+        const highs = rows.map(r => r.hi);
+        const minT = Math.min(24, ...lows) - 1;
+        const maxT = Math.max(31, ...highs) + 1;
+        const span = Math.max(1, maxT - minT);
+
+        document.getElementById("forecastList").innerHTML = rows.map(f => {
+          const leftPct = Math.max(0, Math.round(((f.lo - minT) / span) * 100));
           const widthPct = Math.max(12, Math.round(((f.hi - f.lo) / span) * 100));
+          const extra = [];
+          if (typeof f.rainPct === "number") extra.push(`💧 ${f.rainPct}%`);
+          if (typeof f.uv === "number") extra.push(`UV ${Math.round(f.uv)}`);
+          const descFull = extra.length ? `${f.desc} · ${extra.join(" · ")}` : f.desc;
           return `
             <div class="forecast-row">
               <div class="fc-day">${esc(f.day)}</div>
               <div class="fc-icon" aria-hidden="true">${f.icon}</div>
-              <div class="fc-desc">${esc(f.desc)}</div>
+              <div class="fc-desc">${esc(descFull)}</div>
               <div class="fc-temp-wrap">
                 <div class="fc-temps">${f.hi}°<span class="lo">${f.lo}°</span></div>
                 <div class="temp-bar-track" aria-hidden="true">
@@ -4267,6 +4500,213 @@
             </div>`;
         }).join("");
       }
+
+      function renderWeatherFromCache(cache, isLive = false) {
+        const badge = document.getElementById("liveWxBadge");
+        const meta = document.getElementById("liveWxMeta");
+        const body = document.getElementById("liveWxBody");
+        const fcSub = document.getElementById("forecastSubtitle");
+
+        if (cache && cache.data && cache.data.current && cache.data.daily) {
+          const cur = cache.data.current;
+          const info = wmoToInfo(cur.weather_code);
+          const temp = Math.round(cur.temperature_2m);
+          const feels = Math.round(cur.apparent_temperature);
+          const hum = Math.round(cur.relative_humidity_2m);
+          const wind = Math.round(cur.wind_speed_10m);
+          const precip = Number(cur.precipitation || 0);
+
+          if (badge) {
+            badge.textContent = isLive ? "Live" : "Saved";
+            badge.className = isLive ? "badge badge-sage" : "badge badge-ochre";
+          }
+          if (meta) {
+            meta.textContent = isLive
+              ? `Last updated ${formatUpdatedStamp(cache.fetchedAt)} · Open-Meteo`
+              : `Offline · showing saved forecast (${formatUpdatedStamp(cache.fetchedAt)})`;
+          }
+          if (body) {
+            body.innerHTML = `
+              <div class="live-wx-main">
+                <div class="live-wx-icon" aria-hidden="true">${info.icon}</div>
+                <div>
+                  <div class="live-wx-temp">${temp}°C</div>
+                  <div class="live-wx-cond">${esc(info.desc)}${precip > 0 ? ` · ${precip.toFixed(1)} mm` : ""}</div>
+                </div>
+              </div>
+              <div class="live-wx-stats">
+                <div class="live-wx-stat"><div class="live-wx-stat-label">Feels Like</div><div class="live-wx-stat-val">${feels}°C</div></div>
+                <div class="live-wx-stat"><div class="live-wx-stat-label">Humidity</div><div class="live-wx-stat-val">${hum}%</div></div>
+                <div class="live-wx-stat"><div class="live-wx-stat-label">Wind</div><div class="live-wx-stat-val">${wind} km/h</div></div>
+              </div>`;
+          }
+
+          const d = cache.data.daily;
+          const rows = (d.time || []).map((iso, i) => {
+            const wi = wmoToInfo(d.weather_code ? d.weather_code[i] : 2);
+            let dayLbl = iso;
+            try {
+              const dt = new Date(iso + "T12:00:00");
+              dayLbl = dt.toLocaleDateString("en-AU", { weekday: "short", day: "numeric", month: "short" });
+            } catch {}
+            return {
+              day: dayLbl,
+              icon: wi.icon,
+              desc: wi.desc,
+              hi: Math.round(d.temperature_2m_max[i]),
+              lo: Math.round(d.temperature_2m_min[i]),
+              rainPct: d.precipitation_probability_max ? d.precipitation_probability_max[i] : undefined,
+              uv: d.uv_index_max ? d.uv_index_max[i] : undefined
+            };
+          });
+          if (rows.length) {
+            renderForecastRows(rows);
+            if (fcSub) fcSub.textContent = `High / Low in °C · Open-Meteo 7-day forecast (${isLive ? "live" : "saved offline"})`;
+            return;
+          }
+        }
+
+        // Fallback to built-in static snapshot
+        if (badge) { badge.textContent = "Snapshot"; badge.className = "badge badge-ochre"; }
+        if (meta) meta.textContent = "Offline · showing saved forecast";
+        if (fcSub) fcSub.textContent = "High / Low in °C · Snapshot pulled 23 Dec 2026";
+        renderForecastRows(WEATHER_FORECAST);
+      }
+
+      async function fetchLiveWeather(manual = false) {
+        const btn = document.getElementById("wxRefreshBtn");
+        if (btn && manual) { btn.disabled = true; btn.textContent = "Updating…"; }
+        try {
+          const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+          const t = ctrl ? setTimeout(() => ctrl.abort(), 7000) : null;
+          const res = await fetch(WX_API_URL, ctrl ? { signal: ctrl.signal } : undefined);
+          if (t) clearTimeout(t);
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const data = await res.json();
+          if (!data || !data.current || !data.daily) throw new Error("Bad payload");
+          const payload = { fetchedAt: Date.now(), data };
+          writeWxCache(payload);
+          renderWeatherFromCache(payload, true);
+          if (manual) showToast("Nusa Dua weather updated!");
+        } catch {
+          renderWeatherFromCache(readWxCache(), false);
+          if (manual) showToast("Offline — showing saved forecast");
+        } finally {
+          if (btn) { btn.disabled = false; btn.textContent = "↻ Refresh"; }
+        }
+      }
+
+      function renderWeather() {
+        renderWeatherFromCache(readWxCache(), false);
+      }
+
+      const wxRefreshBtn = document.getElementById("wxRefreshBtn");
+      if (wxRefreshBtn) wxRefreshBtn.addEventListener("click", () => fetchLiveWeather(true));
+
+      /* ===================================================================
+         8B. LIVE AUD ↔ IDR EXCHANGE RATE (open.er-api.com + Offline Cache)
+      =================================================================== */
+      const FX_CACHE_KEY = "bali_mayhem_fx_v1";
+      const FX_API_URL = "https://open.er-api.com/v6/latest/AUD";
+      const FX_FALLBACK_RATE = 12000;
+      let currentAudToIdr = FX_FALLBACK_RATE;
+
+      function readFxCache() {
+        try {
+          const raw = localStorage.getItem(FX_CACHE_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch {
+          return null;
+        }
+      }
+
+      function writeFxCache(payload) {
+        try {
+          localStorage.setItem(FX_CACHE_KEY, JSON.stringify(payload));
+        } catch {}
+      }
+
+      function fmtNumber(n, maxDecimals = 0) {
+        try {
+          return Number(n).toLocaleString("en-AU", { maximumFractionDigits: maxDecimals });
+        } catch {
+          return String(Math.round(n));
+        }
+      }
+
+      function updateFxFromAud() {
+        const audEl = document.getElementById("fxAudInput");
+        const idrEl = document.getElementById("fxIdrInput");
+        if (!audEl || !idrEl) return;
+        const val = parseFloat(audEl.value);
+        if (!Number.isFinite(val) || val < 0) { idrEl.value = ""; return; }
+        idrEl.value = String(Math.round(val * currentAudToIdr));
+      }
+
+      function updateFxFromIdr() {
+        const audEl = document.getElementById("fxAudInput");
+        const idrEl = document.getElementById("fxIdrInput");
+        if (!audEl || !idrEl) return;
+        const val = parseFloat(idrEl.value);
+        if (!Number.isFinite(val) || val < 0 || !currentAudToIdr) { audEl.value = ""; return; }
+        audEl.value = (val / currentAudToIdr).toFixed(2);
+      }
+
+      function applyFxState(cache, isLive = false) {
+        const head = document.getElementById("fxRateHeadline");
+        const meta = document.getElementById("fxMeta");
+        const badge = document.getElementById("fxStatusBadge");
+        if (cache && Number.isFinite(cache.rate) && cache.rate > 0) {
+          currentAudToIdr = cache.rate;
+          if (head) head.textContent = `1 AUD ≈ ${fmtNumber(cache.rate, 0)} IDR`;
+          if (badge) {
+            badge.textContent = isLive ? "Live" : "Cached";
+            badge.className = isLive ? "badge badge-sage" : "badge badge-teal";
+          }
+          if (meta) {
+            meta.textContent = isLive
+              ? `Last updated ${formatUpdatedStamp(cache.fetchedAt)} · open.er-api.com`
+              : `Offline · saved rate from ${formatUpdatedStamp(cache.fetchedAt)}`;
+          }
+        } else {
+          currentAudToIdr = FX_FALLBACK_RATE;
+          if (head) head.textContent = `1 AUD ≈ ${fmtNumber(FX_FALLBACK_RATE, 0)} IDR`;
+          if (badge) { badge.textContent = "Estimated"; badge.className = "badge badge-ochre"; }
+          if (meta) meta.textContent = "Estimated offline rate · tap Refresh when online";
+        }
+        updateFxFromAud();
+      }
+
+      async function fetchLiveFx(manual = false) {
+        const btn = document.getElementById("fxRefreshBtn");
+        if (btn && manual) { btn.disabled = true; btn.textContent = "Updating…"; }
+        try {
+          const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+          const t = ctrl ? setTimeout(() => ctrl.abort(), 7000) : null;
+          const res = await fetch(FX_API_URL, ctrl ? { signal: ctrl.signal } : undefined);
+          if (t) clearTimeout(t);
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const data = await res.json();
+          const rate = data && data.rates && Number(data.rates.IDR);
+          if (!Number.isFinite(rate) || rate <= 0) throw new Error("Missing IDR rate");
+          const payload = { fetchedAt: Date.now(), rate };
+          writeFxCache(payload);
+          applyFxState(payload, true);
+          if (manual) showToast("AUD ↔ IDR rate updated!");
+        } catch {
+          applyFxState(readFxCache(), false);
+          if (manual) showToast("Offline — showing saved rate");
+        } finally {
+          if (btn) { btn.disabled = false; btn.textContent = "↻ Refresh"; }
+        }
+      }
+
+      const fxAudInput = document.getElementById("fxAudInput");
+      const fxIdrInput = document.getElementById("fxIdrInput");
+      const fxRefreshBtn = document.getElementById("fxRefreshBtn");
+      if (fxAudInput) fxAudInput.addEventListener("input", updateFxFromAud);
+      if (fxIdrInput) fxIdrInput.addEventListener("input", updateFxFromIdr);
+      if (fxRefreshBtn) fxRefreshBtn.addEventListener("click", () => fetchLiveFx(true));
 
       /* ===================================================================
          10. GAMES TAB — SWITCHER
@@ -5532,6 +5972,9 @@
         renderExplore();
         renderDinners();
         renderWeather();
+        applyFxState(readFxCache(), false);
+        fetchLiveWeather(false);
+        fetchLiveFx(false);
         updateSurferHud();
         initMemory();
         updateCatcherHud();
